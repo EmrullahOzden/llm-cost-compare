@@ -1,0 +1,54 @@
+{
+  "featuredSponsor": {
+    "enabled": true,
+    "badge": "Featured / Sponsored API",
+    "name": "OpenRouter Unified LLM API",
+    "tagline": "Tek API anahtarıyla 300+ modele erişin — otomatik fallback, sıfır ek gecikme ve gerçek zamanlı maliyet takibi.",
+    "highlight": "Ücretsiz başlangıç kredisi & 0% ek ücretli ücretsiz modeller",
+    "ctaLabel": "API Anahtarı Al",
+    "url": "https://openrouter.ai/?ref=llm-cost-compare"
+  },
+  "defaultAffiliateParam": "ref=llm-cost-compare",
+  "providers": {
+    "openai": {
+      "url": "https://platform.openai.com/docs/models",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    },
+    "anthropic": {
+      "url": "https://console.anthropic.com/",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    },
+    "google": {
+      "url": "https://aistudio.google.com/",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    },
+    "deepseek": {
+      "url": "https://platform.deepseek.com/",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    },
+    "mistralai": {
+      "url": "https://console.mistral.ai/",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    },
+    "meta-llama": {
+      "url": "https://openrouter.ai/models?q=llama",
+      "affiliateParam": "ref=llm-cost-compare"
+    },
+    "x-ai": {
+      "url": "https://console.x.ai/",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    },
+    "qwen": {
+      "url": "https://openrouter.ai/models?q=qwen",
+      "affiliateParam": "ref=llm-cost-compare"
+    },
+    "perplexity": {
+      "url": "https://www.perplexity.ai/settings/api",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    },
+    "cohere": {
+      "url": "https://dashboard.cohere.com/",
+      "affiliateParam": "utm_source=llm-cost-compare"
+    }
+  }
+}

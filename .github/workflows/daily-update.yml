@@ -1,0 +1,44 @@
+name: Günlük LLM Veri Güncelleme
+
+on:
+  schedule:
+    # Her gece 02:00 UTC (05:00 TR) otomatik çalışır
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-models:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu çek
+        uses: actions/checkout@v4
+
+      - name: Python kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Güncel LLM verilerini çek ve işle
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/update_models.py
+
+      - name: Değişiklik varsa commit ve push yap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Sadece models.json içeriğinde (updated_at dışında veya dosya değişikliğinde) fark varsa commit at
+          if git diff --quiet public/data/models.json; then
+            echo "Veri dosyasında değişiklik yok."
+            exit 0
+          fi
+
+          git add public/data/models.json
+          git commit -m "chore(data): günlük LLM fiyat ve model listesi güncellendi"
+          git push
