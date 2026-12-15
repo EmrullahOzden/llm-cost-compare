@@ -1,5 +1,12 @@
 // Turkish source string -> English translation
 const en = {
+  'Hangi yapay zeka modeli sana en ucuza gelir?': 'Which AI model is cheapest for you?',
+  'Aylık kullanımını gir, 400+ modelin maliyetini anında gör.': 'Enter your monthly usage and see the cost of 400+ models instantly.',
+  'Girdi (input) / ay': 'Input tokens / month',
+  'Çıktı (output) / ay': 'Output tokens / month',
+  'En ucuz seçenek': 'Cheapest option',
+  'güncellendi': 'updated',
+  'Model ara... (gpt, claude, gemini, deepseek)': 'Search models... (gpt, claude, gemini, deepseek)',
   // App
   'Her Gece Otomatik Güncellenir • Sıfır Sunucu Maliyeti': 'Auto-updated every night • Zero server cost',
   'LLM Maliyet & Model Karşılaştırıcı': 'LLM Cost & Model Comparison',

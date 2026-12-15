@@ -56,7 +56,7 @@ export default function App() {
   const [selectedProvider, setSelectedProvider] = useState('ALL');
   const [activeFilters, setActiveFilters] = useState([]);
   const [sortBy, setSortBy] = useState('monthly_asc');
-  const [visibleCount, setVisibleCount] = useState(50);
+  const [visibleCount, setVisibleCount] = useState(20);
 
   // Compare state
   const [selectedIds, setSelectedIds] = useState(initial.compareIds);
@@ -208,7 +208,7 @@ export default function App() {
   }, [enrichedModels, selectedIds]);
 
   const toggleFilter = (filterId) => {
-    setVisibleCount(50);
+    setVisibleCount(20);
     setActiveFilters((prev) =>
       prev.includes(filterId) ? prev.filter((id) => id !== filterId) : [...prev, filterId]
     );
@@ -218,7 +218,7 @@ export default function App() {
     setSearchQuery('');
     setSelectedProvider('ALL');
     setActiveFilters([]);
-    setVisibleCount(50);
+    setVisibleCount(20);
   };
 
   const toggleSelectModel = (modelId) => {
@@ -247,60 +247,47 @@ export default function App() {
         className="pointer-events-none fixed inset-x-0 top-0 h-72 bg-gradient-to-b from-emerald-500/[0.07] via-transparent to-transparent"
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8 pb-28">
+      <div className="relative mx-auto max-w-5xl px-4 py-6 sm:px-6 pb-28">
         {/* Header */}
-        <header className="flex flex-col gap-4 border-b border-zinc-800/80 pb-6 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-[11px] font-medium text-emerald-300">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              {t('Her Gece Otomatik Güncellenir • Sıfır Sunucu Maliyeti')}
-            </div>
-            <h1 className="mt-3 flex items-center gap-2.5 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">
-              <Cpu className="h-7 w-7 text-emerald-400 shrink-0" />
-              {t('LLM Maliyet & Model Karşılaştırıcı')}
-            </h1>
-            <p className="mt-1.5 max-w-2xl text-sm text-zinc-400">
-              {t('Güncel yapay zeka API fiyatlarını canlı hesaplayın, bağlam penceresi ve yeteneklere göre filtreleyin, en uygun modeli yan yana seçin.')}
-            </p>
+        <header className="flex items-center justify-between">
+          <div className="flex items-center gap-2.5 text-sm font-semibold text-zinc-100">
+            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+              <Cpu className="h-4 w-4" />
+            </span>
+            LLM Cost Compare
           </div>
-
-          <div className="flex flex-wrap items-center gap-3 text-xs text-zinc-400">
-            <button
-              type="button"
-              onClick={() => setLang(lang === 'tr' ? 'en' : 'tr')}
-              aria-label="Switch language / Dili değiştir"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 font-mono transition hover:border-emerald-500/40 hover:text-emerald-300 cursor-pointer"
-            >
-              <Languages className="h-3.5 w-3.5 text-emerald-400" />
-              {lang === 'tr' ? 'EN' : 'TR'}
-            </button>
-            <div className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 font-mono">
-              <Database className="h-3.5 w-3.5 text-emerald-400" />
-              <span>{dataset?.total_models ?? '—'} {t('model')}</span>
-            </div>
-            <div className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 font-mono">
-              <Clock className="h-3.5 w-3.5 text-zinc-400" />
-              <span>{t('Güncelleme')}: {formatUpdatedAt(dataset?.updated_at, lang)}</span>
-            </div>
-          </div>
+          <button
+            type="button"
+            onClick={() => setLang(lang === 'tr' ? 'en' : 'tr')}
+            aria-label="Switch language / Dili değiştir"
+            className="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-zinc-800/60 px-3 py-1.5 text-xs text-zinc-300 transition hover:bg-zinc-700/60"
+          >
+            <Languages className="h-3.5 w-3.5" />
+            {lang === 'tr' ? 'EN' : 'TR'}
+          </button>
         </header>
 
+        <section className="pb-8 pt-12 text-center sm:pt-16">
+          <h1 className="mx-auto max-w-2xl text-3xl font-semibold tracking-tight text-zinc-50 sm:text-5xl">
+            {t('Hangi yapay zeka modeli sana en ucuza gelir?')}
+          </h1>
+          <p className="mx-auto mt-4 max-w-xl text-base text-zinc-400">
+            {t('Aylık kullanımını gir, 400+ modelin maliyetini anında gör.')}
+          </p>
+          <p className="mt-3 font-mono text-xs text-zinc-600">
+            {dataset?.total_models ?? '—'} {t('model')} · {t('güncellendi')} {formatUpdatedAt(dataset?.updated_at, lang)}
+          </p>
+        </section>
+
         {/* Main Content */}
-        <main className="mt-6 space-y-6">
+        <main className="space-y-6">
           <CostCalculator
-            calcMode={calcMode}
-            setCalcMode={setCalcMode}
             monthlyInputTokens={monthlyInputTokens}
             setMonthlyInputTokens={setMonthlyInputTokens}
             monthlyOutputTokens={monthlyOutputTokens}
             setMonthlyOutputTokens={setMonthlyOutputTokens}
-            dailyMessages={dailyMessages}
-            setDailyMessages={setDailyMessages}
-            workloadProfileId={workloadProfileId}
-            setWorkloadProfileId={setWorkloadProfileId}
             cheapestPaidModel={cheapestPaidModel}
             cheapestPaidCost={cheapestPaidCost}
-            freeModelCount={freeModelCount}
           />
 
           <SponsoredBanner sponsor={affiliatesConfig.featuredSponsor} sponsorHref={sponsorHref} />
@@ -309,12 +296,12 @@ export default function App() {
             searchQuery={searchQuery}
             setSearchQuery={(v) => {
               setSearchQuery(v);
-              setVisibleCount(50);
+              setVisibleCount(20);
             }}
             selectedProvider={selectedProvider}
             setSelectedProvider={(v) => {
               setSelectedProvider(v);
-              setVisibleCount(50);
+              setVisibleCount(20);
             }}
             providers={dataset?.providers || []}
             providerCounts={providerCounts}
@@ -348,7 +335,7 @@ export default function App() {
               affiliatesConfig={affiliatesConfig}
               maxMonthlyCostInView={maxMonthlyCostInView}
               visibleCount={visibleCount}
-              onShowMore={() => setVisibleCount((c) => c + 50)}
+              onShowMore={() => setVisibleCount((c) => c + 20)}
               onShowAll={() => setVisibleCount(filteredAndSortedModels.length)}
               onSortHeaderClick={setSortBy}
               sortBy={sortBy}
@@ -357,7 +344,7 @@ export default function App() {
         </main>
 
         {/* Footer */}
-        <footer className="mt-12 border-t border-zinc-800/70 pt-6 text-xs text-zinc-500 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <footer className="mt-16 border-t border-zinc-800/50 pt-6 text-xs text-zinc-500 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <p>
             {t('Veri kaynağı:')}{' '}
             <a
