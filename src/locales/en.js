@@ -1,5 +1,6 @@
 // Turkish source string -> English translation
 const en = {
+  'Tüm modeller': 'All models',
   'Hangi yapay zeka modeli sana en ucuza gelir?': 'Which AI model is cheapest for you?',
   'Aylık kullanımını gir, 400+ modelin maliyetini anında gör.': 'Enter your monthly usage and see the cost of 400+ models instantly.',
   'Girdi (input) / ay': 'Input tokens / month',

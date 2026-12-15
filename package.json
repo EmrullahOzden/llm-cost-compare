@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/generate_pages.mjs",
     "preview": "vite preview",
     "update-models": "python scripts/update_models.py"
   },

@@ -358,6 +358,10 @@ export default function App() {
             {t('• Fiyatlar 1M token başına USD cinsindendir.')}
           </p>
           <p className="font-mono text-[11px]">
+            <a href="/models/" className="text-zinc-400 hover:text-emerald-300">
+              {t('Tüm modeller')}
+            </a>
+            {' · '}
             {t('GitHub Actions ile otonom günlük güncelleme')}
             {sponsorHref && (
               <>
