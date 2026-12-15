@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Clock, Cpu, Database, RefreshCw } from 'lucide-react';
+import { Clock, Cpu, Database, Languages, RefreshCw } from 'lucide-react';
+import { useLang } from './i18n.jsx';
 import affiliatesConfig from '../config/affiliates.json';
 import CostCalculator from './components/CostCalculator';
 import SponsoredBanner from './components/SponsoredBanner';
@@ -32,6 +33,11 @@ function getInitialUrlState() {
 }
 
 export default function App() {
+  const { lang, setLang, t } = useLang();
+  const sponsorContact = affiliatesConfig.sponsorContact;
+  const sponsorHref = sponsorContact?.email
+    ? `mailto:${sponsorContact.email}?subject=${encodeURIComponent(sponsorContact.subject || 'Sponsorship')}`
+    : null;
   const initial = useMemo(() => getInitialUrlState(), []);
 
   const [dataset, setDataset] = useState(null);
@@ -247,26 +253,34 @@ export default function App() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-[11px] font-medium text-emerald-300">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              Her Gece Otomatik Güncellenir • Sıfır Sunucu Maliyeti
+              {t('Her Gece Otomatik Güncellenir • Sıfır Sunucu Maliyeti')}
             </div>
             <h1 className="mt-3 flex items-center gap-2.5 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">
               <Cpu className="h-7 w-7 text-emerald-400 shrink-0" />
-              LLM Maliyet &amp; Model Karşılaştırıcı
+              {t('LLM Maliyet & Model Karşılaştırıcı')}
             </h1>
             <p className="mt-1.5 max-w-2xl text-sm text-zinc-400">
-              Güncel yapay zeka API fiyatlarını canlı hesaplayın, bağlam penceresi ve yeteneklere
-              göre filtreleyin, en uygun modeli yan yana seçin.
+              {t('Güncel yapay zeka API fiyatlarını canlı hesaplayın, bağlam penceresi ve yeteneklere göre filtreleyin, en uygun modeli yan yana seçin.')}
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-3 text-xs text-zinc-400">
+            <button
+              type="button"
+              onClick={() => setLang(lang === 'tr' ? 'en' : 'tr')}
+              aria-label="Switch language / Dili değiştir"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 font-mono transition hover:border-emerald-500/40 hover:text-emerald-300 cursor-pointer"
+            >
+              <Languages className="h-3.5 w-3.5 text-emerald-400" />
+              {lang === 'tr' ? 'EN' : 'TR'}
+            </button>
             <div className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 font-mono">
               <Database className="h-3.5 w-3.5 text-emerald-400" />
-              <span>{dataset?.total_models ?? '—'} model</span>
+              <span>{dataset?.total_models ?? '—'} {t('model')}</span>
             </div>
             <div className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 font-mono">
               <Clock className="h-3.5 w-3.5 text-zinc-400" />
-              <span>Güncelleme: {formatUpdatedAt(dataset?.updated_at)}</span>
+              <span>{t('Güncelleme')}: {formatUpdatedAt(dataset?.updated_at, lang)}</span>
             </div>
           </div>
         </header>
@@ -289,7 +303,7 @@ export default function App() {
             freeModelCount={freeModelCount}
           />
 
-          <SponsoredBanner sponsor={affiliatesConfig.featuredSponsor} />
+          <SponsoredBanner sponsor={affiliatesConfig.featuredSponsor} sponsorHref={sponsorHref} />
 
           <FilterBar
             searchQuery={searchQuery}
@@ -316,15 +330,15 @@ export default function App() {
           {loading ? (
             <div className="flex flex-col items-center justify-center rounded-2xl border border-zinc-800/80 bg-zinc-900/40 py-20 text-zinc-400">
               <RefreshCw className="h-6 w-6 animate-spin text-emerald-400" />
-              <p className="mt-3 text-sm">Güncel LLM verileri yükleniyor...</p>
+              <p className="mt-3 text-sm">{t('Güncel LLM verileri yükleniyor...')}</p>
             </div>
           ) : error ? (
             <div className="rounded-2xl border border-red-500/30 bg-red-950/20 p-6 text-center text-sm text-red-300">
-              Veri dosyası okunamadı: {error}. Önce{' '}
+              {t('Veri dosyası okunamadı')}: {error}. {t('Önce')}{' '}
               <code className="font-mono text-xs bg-zinc-900 px-1.5 py-0.5 rounded">
                 python scripts/update_models.py
               </code>{' '}
-              komutunu çalıştırın.
+              {t('komutunu çalıştırın.')}
             </div>
           ) : (
             <ModelTable
@@ -345,7 +359,7 @@ export default function App() {
         {/* Footer */}
         <footer className="mt-12 border-t border-zinc-800/70 pt-6 text-xs text-zinc-500 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            Veri kaynağı:{' '}
+            {t('Veri kaynağı:')}{' '}
             <a
               href="https://openrouter.ai/api/v1/models"
               target="_blank"
@@ -354,10 +368,18 @@ export default function App() {
             >
               OpenRouter Public API
             </a>{' '}
-            • Fiyatlar 1M token başına USD cinsindendir.
+            {t('• Fiyatlar 1M token başına USD cinsindendir.')}
           </p>
           <p className="font-mono text-[11px]">
-            GitHub Actions ile otonom günlük güncelleme
+            {t('GitHub Actions ile otonom günlük güncelleme')}
+            {sponsorHref && (
+              <>
+                {' · '}
+                <a href={sponsorHref} className="text-zinc-400 hover:text-emerald-300">
+                  {t('Sponsor Ol')}
+                </a>
+              </>
+            )}
           </p>
         </footer>
       </div>

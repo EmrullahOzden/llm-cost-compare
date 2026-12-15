@@ -6,7 +6,10 @@
     "tagline": "Tek API anahtarıyla 300+ modele erişin — otomatik fallback, sıfır ek gecikme ve gerçek zamanlı maliyet takibi.",
     "highlight": "Ücretsiz başlangıç kredisi & 0% ek ücretli ücretsiz modeller",
     "ctaLabel": "API Anahtarı Al",
-    "url": "https://openrouter.ai/?ref=llm-cost-compare"
+    "url": "https://openrouter.ai/?ref=llm-cost-compare",
+    "taglineEn": "One API key for 300+ models — automatic fallbacks, no extra latency and real-time cost tracking.",
+    "highlightEn": "Free starter credits & free models with 0% markup",
+    "ctaLabelEn": "Get API Key"
   },
   "defaultAffiliateParam": "ref=llm-cost-compare",
   "providers": {
@@ -50,5 +53,9 @@
       "url": "https://dashboard.cohere.com/",
       "affiliateParam": "utm_source=llm-cost-compare"
     }
+  },
+  "sponsorContact": {
+    "email": "emrullahozden05@gmail.com",
+    "subject": "Sponsorship inquiry - LLM Cost Compare"
   }
 }

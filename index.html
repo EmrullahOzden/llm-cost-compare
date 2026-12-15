@@ -1,13 +1,49 @@
 <!doctype html>
-<html lang="tr" class="dark">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LLM Fiyat & Maliyet Hesaplayıcı — Güncel Yapay Zeka Modelleri Karşılaştırma</title>
+    <title>LLM Pricing & Cost Calculator — Compare AI Models (OpenAI, Claude, Gemini, DeepSeek)</title>
     <meta
       name="description"
-      content="OpenAI, Anthropic, Google, Meta, DeepSeek ve Mistral gibi yüzlerce LLM modelinin güncel token fiyatlarını, context penceresini ve aylık maliyetini canlı hesaplayın ve yan yana karşılaştırın."
+      content="Compare live token prices, context windows and monthly costs of hundreds of LLMs from OpenAI, Anthropic, Google, Meta, DeepSeek and Mistral. Updated daily."
     />
+    <meta name="keywords" content="LLM pricing, AI API cost calculator, OpenAI pricing, Claude pricing, Gemini pricing, DeepSeek, token cost, LLM comparison, yapay zeka fiyatları" />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://llm-cost-compare.vercel.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LLM Cost Compare" />
+    <meta property="og:url" content="https://llm-cost-compare.vercel.app/" />
+    <meta property="og:title" content="LLM Pricing & Cost Calculator — Compare AI Models (OpenAI, Claude, Gemini, DeepSeek)" />
+    <meta
+      property="og:description"
+      content="Compare live token prices, context windows and monthly costs of hundreds of LLMs from OpenAI, Anthropic, Google, Meta, DeepSeek and Mistral. Updated daily."
+    />
+    <meta property="og:image" content="https://llm-cost-compare.vercel.app/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LLM Pricing & Cost Calculator — Compare AI Models" />
+    <meta
+      name="twitter:description"
+      content="Compare live token prices, context windows and monthly costs of hundreds of LLMs. Updated daily."
+    />
+    <meta name="twitter:image" content="https://llm-cost-compare.vercel.app/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "LLM Cost Compare",
+        "url": "https://llm-cost-compare.vercel.app/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "description": "Live LLM API price comparison and monthly cost calculator, updated daily.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,6 +52,7 @@
     />
   </head>
   <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+    <noscript>LLM Cost Compare — live LLM pricing and cost calculator. Please enable JavaScript.</noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

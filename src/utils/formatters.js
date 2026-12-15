@@ -20,8 +20,8 @@ export function formatCurrency(amount) {
   }).format(amount);
 }
 
-export function formatTokenPrice(pricePer1M) {
-  if (pricePer1M === 0) return 'Ücretsiz';
+export function formatTokenPrice(pricePer1M, freeLabel = 'Ücretsiz') {
+  if (pricePer1M === 0) return freeLabel;
   if (pricePer1M < 0.01) return `$${pricePer1M.toFixed(4)}`;
   if (pricePer1M < 1) return `$${pricePer1M.toFixed(3)}`;
   return `$${pricePer1M.toFixed(2)}`;
@@ -52,11 +52,11 @@ export function formatTokensCompact(count) {
   return String(count);
 }
 
-export function formatUpdatedAt(isoString) {
-  if (!isoString) return 'Bilinmiyor';
+export function formatUpdatedAt(isoString, lang = 'tr') {
+  if (!isoString) return lang === 'en' ? 'Unknown' : 'Bilinmiyor';
   try {
     const date = new Date(isoString);
-    return new Intl.DateTimeFormat('tr-TR', {
+    return new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'tr-TR', {
       day: '2-digit',
       month: 'short',
       year: 'numeric',

@@ -1,4 +1,5 @@
 import { GitCompareArrows, Trash2, X } from 'lucide-react';
+import { useT } from '../i18n.jsx';
 
 export default function CompareBar({
   selectedModels,
@@ -6,6 +7,7 @@ export default function CompareBar({
   onClear,
   onOpenCompare,
 }) {
+  const t = useT();
   if (selectedModels.length === 0) return null;
 
   const canCompare = selectedModels.length >= 2;
@@ -15,7 +17,7 @@ export default function CompareBar({
       <div className="flex flex-col gap-3 rounded-2xl border border-emerald-500/30 bg-zinc-950/95 p-3.5 shadow-2xl shadow-black/70 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-xs font-medium text-zinc-400 mr-1">
-            Karşılaştırma ({selectedModels.length}/3):
+            {t('Karşılaştırma')} ({selectedModels.length}/3):
           </span>
           {selectedModels.map((model) => (
             <span
@@ -42,7 +44,7 @@ export default function CompareBar({
             className="inline-flex items-center gap-1 rounded-xl border border-zinc-800 px-3 py-2 text-xs font-medium text-zinc-400 transition hover:border-zinc-700 hover:text-zinc-200 cursor-pointer"
           >
             <Trash2 className="h-3.5 w-3.5" />
-            Temizle
+            {t('Temizle')}
           </button>
           <button
             type="button"
@@ -55,7 +57,7 @@ export default function CompareBar({
             }`}
           >
             <GitCompareArrows className="h-3.5 w-3.5" />
-            Karşılaştır {canCompare ? `(${selectedModels.length})` : '(En az 2)'}
+            {t('Karşılaştır')} {canCompare ? `(${selectedModels.length})` : `(${t('En az 2')})`}
           </button>
         </div>
       </div>

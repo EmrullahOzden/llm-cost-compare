@@ -1,5 +1,6 @@
 import { ArrowUpDown, RotateCcw, Search, X } from 'lucide-react';
 import { POPULAR_PROVIDERS_ORDER } from '../utils/formatters';
+import { useT } from '../i18n.jsx';
 
 const QUICK_FILTERS = [
   { id: 'free', label: 'Sadece Ücretsizler' },
@@ -33,6 +34,7 @@ export default function FilterBar({
   filteredCount,
   totalCount,
 }) {
+  const t = useT();
   const sortedProviders = [...providers].sort((a, b) => {
     const idxA = POPULAR_PROVIDERS_ORDER.indexOf(a);
     const idxB = POPULAR_PROVIDERS_ORDER.indexOf(b);
@@ -55,7 +57,7 @@ export default function FilterBar({
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Model adı, sağlayıcı veya ID ara (örn. gpt-4o, claude, deepseek)..."
+            placeholder={t('Model adı, sağlayıcı veya ID ara (örn. gpt-4o, claude, deepseek)...')}
             className="w-full rounded-xl border border-zinc-800 bg-zinc-900/70 py-2.5 pl-10 pr-9 text-sm text-zinc-100 placeholder:text-zinc-500 outline-none transition focus:border-emerald-500/50 focus:ring-2 focus:ring-emerald-500/15"
           />
           {searchQuery && (
@@ -78,7 +80,7 @@ export default function FilterBar({
             aria-label="Sağlayıcıya göre filtrele"
             className="w-full rounded-xl border border-zinc-800 bg-zinc-900/70 px-3.5 py-2.5 text-sm text-zinc-200 outline-none transition focus:border-emerald-500/50 focus:ring-2 focus:ring-emerald-500/15 cursor-pointer"
           >
-            <option value="ALL">Tüm Sağlayıcılar ({totalCount})</option>
+            <option value="ALL">{t('Tüm Sağlayıcılar')} ({totalCount})</option>
             {sortedProviders.map((prov) => (
               <option key={prov} value={prov}>
                 {prov} ({providerCounts[prov] || 0})
@@ -98,7 +100,7 @@ export default function FilterBar({
           >
             {SORT_OPTIONS.map((opt) => (
               <option key={opt.value} value={opt.value}>
-                {opt.label}
+                {t(opt.label)}
               </option>
             ))}
           </select>
@@ -121,7 +123,7 @@ export default function FilterBar({
                     : 'border-zinc-800 bg-zinc-900/60 text-zinc-400 hover:border-zinc-700 hover:text-zinc-200'
                 }`}
               >
-                {filter.label}
+                {t(filter.label)}
               </button>
             );
           })}
@@ -133,13 +135,13 @@ export default function FilterBar({
               className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs text-zinc-400 hover:text-zinc-100 transition cursor-pointer"
             >
               <RotateCcw className="h-3 w-3" />
-              Sıfırla
+              {t('Sıfırla')}
             </button>
           )}
         </div>
 
         <div className="text-xs text-zinc-400 font-mono">
-          <span className="font-semibold text-zinc-200">{filteredCount}</span> / {totalCount} model
+          <span className="font-semibold text-zinc-200">{filteredCount}</span> / {totalCount} {t('model')}
         </div>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useT } from '../i18n.jsx';
 import { ArrowUpRight, Check, Copy, Layers } from 'lucide-react';
 import {
   TAG_STYLES,
@@ -20,6 +21,7 @@ export default function ModelTable({
   onSortHeaderClick,
   sortBy,
 }) {
+  const t = useT();
   const [copiedId, setCopiedId] = useState(null);
 
   const handleCopyId = (modelId) => {
@@ -35,9 +37,9 @@ export default function ModelTable({
     return (
       <div className="rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-12 text-center">
         <Layers className="mx-auto h-8 w-8 text-zinc-600" />
-        <h3 className="mt-3 text-sm font-medium text-zinc-200">Eşleşen model bulunamadı</h3>
+        <h3 className="mt-3 text-sm font-medium text-zinc-200">{t('Eşleşen model bulunamadı')}</h3>
         <p className="mt-1 text-xs text-zinc-500">
-          Arama terimini değiştirin veya aktif filtrelerden bazılarını kaldırın.
+          {t('Arama terimini değiştirin veya aktif filtrelerden bazılarını kaldırın.')}
         </p>
       </div>
     );
@@ -52,9 +54,9 @@ export default function ModelTable({
             <thead>
               <tr className="border-b border-zinc-800/90 bg-zinc-950/70 text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
                 <th className="w-11 py-3.5 pl-4 pr-2 text-center" title="Karşılaştırmak için en fazla 3 model seçin">
-                  Seç
+                  {t('Seç')}
                 </th>
-                <th className="py-3.5 px-3">Model & Özellikler</th>
+                <th className="py-3.5 px-3">{t('Model & Özellikler')}</th>
                 <th className="py-3.5 px-3 text-right">
                   <button
                     type="button"
@@ -100,7 +102,7 @@ export default function ModelTable({
                         : ''
                     }`}
                   >
-                    Aylık Maliyet
+                    {t('Aylık Maliyet')}
                   </button>
                 </th>
                 <th className="w-20 py-3.5 pl-2 pr-4 text-right">API</th>
@@ -188,12 +190,12 @@ export default function ModelTable({
 
                     {/* Input Price */}
                     <td className="py-3.5 px-3 text-right align-middle font-mono text-xs text-zinc-300 whitespace-nowrap">
-                      {formatTokenPrice(model.input_price_per_1m)}
+                      {formatTokenPrice(model.input_price_per_1m, t('Ücretsiz'))}
                     </td>
 
                     {/* Output Price */}
                     <td className="py-3.5 px-3 text-right align-middle font-mono text-xs text-zinc-300 whitespace-nowrap">
-                      {formatTokenPrice(model.output_price_per_1m)}
+                      {formatTokenPrice(model.output_price_per_1m, t('Ücretsiz'))}
                     </td>
 
                     {/* Context */}
@@ -208,7 +210,7 @@ export default function ModelTable({
                           isFree ? 'text-emerald-400' : 'text-zinc-100'
                         }`}
                       >
-                        {isFree ? 'Ücretsiz' : formatCurrency(model.monthlyCost)}
+                        {isFree ? t('Ücretsiz') : formatCurrency(model.monthlyCost)}
                       </div>
                       {!isFree && (
                         <div className="mt-1 ml-auto h-1 w-24 overflow-hidden rounded-full bg-zinc-800">
@@ -273,9 +275,9 @@ export default function ModelTable({
                       isFree ? 'text-emerald-400' : 'text-zinc-100'
                     }`}
                   >
-                    {isFree ? 'Ücretsiz' : formatCurrency(model.monthlyCost)}
+                    {isFree ? t('Ücretsiz') : formatCurrency(model.monthlyCost)}
                   </div>
-                  <div className="text-[10px] text-zinc-500">tahmini / ay</div>
+                  <div className="text-[10px] text-zinc-500">{t('tahmini / ay')}</div>
                 </div>
               </div>
 
@@ -298,13 +300,13 @@ export default function ModelTable({
                 <div>
                   <div className="text-[10px] text-zinc-500">1M Input</div>
                   <div className="font-mono text-xs text-zinc-200">
-                    {formatTokenPrice(model.input_price_per_1m)}
+                    {formatTokenPrice(model.input_price_per_1m, t('Ücretsiz'))}
                   </div>
                 </div>
                 <div>
                   <div className="text-[10px] text-zinc-500">1M Output</div>
                   <div className="font-mono text-xs text-zinc-200">
-                    {formatTokenPrice(model.output_price_per_1m)}
+                    {formatTokenPrice(model.output_price_per_1m, t('Ücretsiz'))}
                   </div>
                 </div>
                 <div>
@@ -329,7 +331,7 @@ export default function ModelTable({
                   }`}
                 >
                   {isSelected ? <Check className="h-3.5 w-3.5" /> : null}
-                  {isSelected ? 'Seçildi' : 'Karşılaştır'}
+                  {isSelected ? t('Seçildi') : t('Karşılaştır')}
                 </button>
 
                 <a
@@ -338,7 +340,7 @@ export default function ModelTable({
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-emerald-500/40 hover:text-emerald-300"
                 >
-                  API&apos;ye Git
+                  {t("API'ye Git")}
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </div>
@@ -355,14 +357,14 @@ export default function ModelTable({
             onClick={onShowMore}
             className="rounded-xl border border-zinc-800 bg-zinc-900/70 px-5 py-2.5 text-xs font-medium text-zinc-200 transition hover:border-zinc-700 hover:bg-zinc-800/80 cursor-pointer"
           >
-            Daha Fazla Göster (+{Math.min(50, remaining)})
+            {t('Daha Fazla Göster')} (+{Math.min(50, remaining)})
           </button>
           <button
             type="button"
             onClick={onShowAll}
             className="rounded-xl px-4 py-2.5 text-xs font-medium text-zinc-400 transition hover:text-zinc-200 cursor-pointer"
           >
-            Tümünü Göster ({models.length})
+            {t('Tümünü Göster')} ({models.length})
           </button>
         </div>
       )}

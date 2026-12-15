@@ -1,5 +1,6 @@
 import { Calculator, MessageSquare, Sliders, Sparkles, TrendingDown } from 'lucide-react';
 import { formatCurrency, formatTokensCompact } from '../utils/formatters';
+import { useT } from '../i18n.jsx';
 
 const TOKEN_STEPS = [
   100_000,
@@ -64,6 +65,7 @@ export default function CostCalculator({
   cheapestPaidCost,
   freeModelCount,
 }) {
+  const t = useT();
   const inputIdx = closestStepIndex(TOKEN_STEPS, monthlyInputTokens);
   const outputIdx = closestStepIndex(TOKEN_STEPS, monthlyOutputTokens);
   const msgIdx = closestStepIndex(MESSAGE_STEPS, dailyMessages);
@@ -100,10 +102,10 @@ export default function CostCalculator({
           </div>
           <div>
             <h2 className="text-base font-semibold text-zinc-100">
-              Canlı Aylık Maliyet Hesaplayıcı
+              {t('Canlı Aylık Maliyet Hesaplayıcı')}
             </h2>
             <p className="text-xs text-zinc-400">
-              Kaydırıcıları hareket ettirin; tablodaki tüm modellerin tahmini aylık faturası anlık güncellensin.
+              {t('Kaydırıcıları hareket ettirin; tablodaki tüm modellerin tahmini aylık faturası anlık güncellensin.')}
             </p>
           </div>
         </div>
@@ -120,7 +122,7 @@ export default function CostCalculator({
             }`}
           >
             <Sliders className="h-3.5 w-3.5" />
-            Aylık Token
+            {t('Aylık Token')}
           </button>
           <button
             type="button"
@@ -132,7 +134,7 @@ export default function CostCalculator({
             }`}
           >
             <MessageSquare className="h-3.5 w-3.5" />
-            Günlük Mesaj
+            {t('Günlük Mesaj')}
           </button>
         </div>
       </div>
@@ -141,7 +143,7 @@ export default function CostCalculator({
         <div className="mt-5 space-y-5">
           {/* Quick Presets */}
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs text-zinc-500 mr-1">Hazır senaryolar:</span>
+            <span className="text-xs text-zinc-500 mr-1">{t('Hazır senaryolar:')}</span>
             {TOKEN_PRESETS.map((preset) => {
               const isActive =
                 monthlyInputTokens === preset.input && monthlyOutputTokens === preset.output;
@@ -159,7 +161,7 @@ export default function CostCalculator({
                       : 'border-zinc-800 bg-zinc-950/60 text-zinc-400 hover:border-zinc-700 hover:text-zinc-200'
                   }`}
                 >
-                  <span className="font-medium">{preset.label}</span>
+                  <span className="font-medium">{t(preset.label)}</span>
                   <span className="ml-1.5 font-mono text-[11px] opacity-75">{preset.sub}</span>
                 </button>
               );
@@ -171,11 +173,11 @@ export default function CostCalculator({
             <div className="rounded-xl border border-zinc-800/80 bg-zinc-950/60 p-4">
               <div className="flex items-baseline justify-between mb-3">
                 <label htmlFor="input-slider" className="text-xs font-medium text-zinc-300">
-                  Aylık Input (Girdi) Token
+                  {t('Aylık Input (Girdi) Token')}
                 </label>
                 <span className="font-mono text-lg font-semibold text-emerald-400">
                   {formatTokensCompact(monthlyInputTokens)}
-                  <span className="ml-1 text-xs font-normal text-zinc-500">token/ay</span>
+                  <span className="ml-1 text-xs font-normal text-zinc-500">{t('token/ay')}</span>
                 </span>
               </div>
               <input
@@ -200,11 +202,11 @@ export default function CostCalculator({
             <div className="rounded-xl border border-zinc-800/80 bg-zinc-950/60 p-4">
               <div className="flex items-baseline justify-between mb-3">
                 <label htmlFor="output-slider" className="text-xs font-medium text-zinc-300">
-                  Aylık Output (Çıktı) Token
+                  {t('Aylık Output (Çıktı) Token')}
                 </label>
                 <span className="font-mono text-lg font-semibold text-sky-400">
                   {formatTokensCompact(monthlyOutputTokens)}
-                  <span className="ml-1 text-xs font-normal text-zinc-500">token/ay</span>
+                  <span className="ml-1 text-xs font-normal text-zinc-500">{t('token/ay')}</span>
                 </span>
               </div>
               <input
@@ -232,11 +234,11 @@ export default function CostCalculator({
           <div className="rounded-xl border border-zinc-800/80 bg-zinc-950/60 p-4">
             <div className="flex items-baseline justify-between mb-3">
               <label htmlFor="messages-slider" className="text-xs font-medium text-zinc-300">
-                Günlük Mesaj / API İsteği
+                {t('Günlük Mesaj / API İsteği')}
               </label>
               <span className="font-mono text-lg font-semibold text-emerald-400">
                 {dailyMessages.toLocaleString('tr-TR')}
-                <span className="ml-1 text-xs font-normal text-zinc-500">istek/gün</span>
+                <span className="ml-1 text-xs font-normal text-zinc-500">{t('istek/gün')}</span>
               </span>
             </div>
             <input
@@ -260,7 +262,7 @@ export default function CostCalculator({
           {/* Workload Profile */}
           <div className="rounded-xl border border-zinc-800/80 bg-zinc-950/60 p-4">
             <div className="text-xs font-medium text-zinc-300 mb-2.5">
-              Ortalama İstek Profili (30 gün)
+              {t('Ortalama İstek Profili (30 gün)')}
             </div>
             <div className="grid grid-cols-3 gap-2">
               {WORKLOAD_PROFILES.map((profile) => {
@@ -276,7 +278,7 @@ export default function CostCalculator({
                         : 'border-zinc-800 bg-zinc-900/70 text-zinc-400 hover:border-zinc-700 hover:text-zinc-200'
                     }`}
                   >
-                    <div className="text-xs font-medium truncate">{profile.label}</div>
+                    <div className="text-xs font-medium truncate">{t(profile.label)}</div>
                     <div className="mt-0.5 font-mono text-[10px] opacity-75">
                       {formatTokensCompact(profile.inPerMsg)} / {formatTokensCompact(profile.outPerMsg)}
                     </div>
@@ -285,8 +287,8 @@ export default function CostCalculator({
               })}
             </div>
             <div className="mt-2.5 text-[11px] text-zinc-400 font-mono">
-              Hesaplanan hacim: {formatTokensCompact(monthlyInputTokens)} Input +{' '}
-              {formatTokensCompact(monthlyOutputTokens)} Output / ay
+              {t('Hesaplanan hacim:')} {formatTokensCompact(monthlyInputTokens)} Input +{' '}
+              {formatTokensCompact(monthlyOutputTokens)} Output / {t('ay')}
             </div>
           </div>
         </div>
@@ -295,7 +297,7 @@ export default function CostCalculator({
       {/* Live Summary Strip */}
       <div className="mt-5 grid grid-cols-1 gap-3 border-t border-zinc-800/80 pt-4 sm:grid-cols-3">
         <div className="flex items-center justify-between rounded-xl bg-zinc-950/50 px-3.5 py-2.5 border border-zinc-800/60">
-          <span className="text-xs text-zinc-400">Toplam Aylık Hacim</span>
+          <span className="text-xs text-zinc-400">{t('Toplam Aylık Hacim')}</span>
           <span className="font-mono text-sm font-semibold text-zinc-100">
             {formatTokensCompact(monthlyInputTokens + monthlyOutputTokens)} token
           </span>
@@ -304,20 +306,20 @@ export default function CostCalculator({
         <div className="flex items-center justify-between rounded-xl bg-zinc-950/50 px-3.5 py-2.5 border border-zinc-800/60">
           <span className="inline-flex items-center gap-1.5 text-xs text-zinc-400">
             <TrendingDown className="h-3.5 w-3.5 text-emerald-400" />
-            En Ucuz Ücretli
+            {t('En Ucuz Ücretli')}
           </span>
           <span className="font-mono text-sm font-semibold text-emerald-400 truncate max-w-[180px]" title={cheapestPaidModel?.name}>
-            {cheapestPaidModel ? `${formatCurrency(cheapestPaidCost)}/ay` : '—'}
+            {cheapestPaidModel ? `${formatCurrency(cheapestPaidCost)}/{t('ay')}` : '—'}
           </span>
         </div>
 
         <div className="flex items-center justify-between rounded-xl bg-zinc-950/50 px-3.5 py-2.5 border border-zinc-800/60">
           <span className="inline-flex items-center gap-1.5 text-xs text-zinc-400">
             <Sparkles className="h-3.5 w-3.5 text-emerald-400" />
-            Ücretsiz Modeller
+            {t('Ücretsiz Modeller')}
           </span>
           <span className="font-mono text-sm font-semibold text-zinc-100">
-            {freeModelCount} model
+            {freeModelCount} {t('model')}
           </span>
         </div>
       </div>

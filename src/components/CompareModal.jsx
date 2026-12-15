@@ -10,6 +10,7 @@ import {
   Share2,
   X,
 } from 'lucide-react';
+import { useT } from '../i18n.jsx';
 import {
   TAG_STYLES,
   calculateMonthlyCost,
@@ -31,6 +32,7 @@ export default function CompareModal({
   affiliatesConfig,
   onRemoveModel,
 }) {
+  const t = useT();
   const [copiedLink, setCopiedLink] = useState(false);
 
   useEffect(() => {
@@ -83,11 +85,11 @@ export default function CompareModal({
             </div>
             <div>
               <h2 className="text-lg font-semibold text-zinc-100">
-                Yan Yana Model Karşılaştırması
+                {t('Yan Yana Model Karşılaştırması')}
               </h2>
               <p className="text-xs text-zinc-400 font-mono">
-                Hesaplanan hacim: {formatTokensCompact(monthlyInputTokens)} Input +{' '}
-                {formatTokensCompact(monthlyOutputTokens)} Output / ay
+                {t('Hesaplanan hacim:')} {formatTokensCompact(monthlyInputTokens)} Input +{' '}
+                {formatTokensCompact(monthlyOutputTokens)} Output / {t('ay')}
               </p>
             </div>
           </div>
@@ -99,7 +101,7 @@ export default function CompareModal({
               className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-500/35 bg-emerald-500/10 px-3.5 py-2 text-xs font-medium text-emerald-300 transition hover:bg-emerald-500/20 cursor-pointer"
             >
               {copiedLink ? <Check className="h-3.5 w-3.5" /> : <Share2 className="h-3.5 w-3.5" />}
-              {copiedLink ? 'Link Kopyalandı!' : 'Paylaşım Linkini Kopyala'}
+              {copiedLink ? t('Link Kopyalandı!') : t('Paylaşım Linkini Kopyala')}
             </button>
             <button
               type="button"
@@ -147,13 +149,13 @@ export default function CompareModal({
                       {isCheapest && (
                         <span className="inline-flex items-center gap-1 rounded-md border border-emerald-500/35 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-300">
                           <Award className="h-3 w-3" />
-                          En Ekonomik
+                          {t('En Ekonomik')}
                         </span>
                       )}
                       {isLargestCtx && (
                         <span className="inline-flex items-center gap-1 rounded-md border border-sky-500/35 bg-sky-500/15 px-2 py-0.5 text-[10px] font-semibold text-sky-300">
                           <Maximize2 className="h-3 w-3" />
-                          En Geniş Bağlam
+                          {t('En Geniş Bağlam')}
                         </span>
                       )}
                     </div>
@@ -176,21 +178,21 @@ export default function CompareModal({
                   {/* Monthly Cost Box */}
                   <div className="mt-4 rounded-xl border border-zinc-800/80 bg-zinc-950/70 p-3.5">
                     <div className="flex items-baseline justify-between">
-                      <span className="text-xs text-zinc-400">Aylık Tahmini Maliyet</span>
+                      <span className="text-xs text-zinc-400">{t('Aylık Tahmini Maliyet')}</span>
                       {savingsPct > 0 && (
                         <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-300">
-                          %{savingsPct} daha ucuz
+                          {t('%{n} daha ucuz').replace('{n}', savingsPct)}
                         </span>
                       )}
                     </div>
                     <div className="mt-1 font-mono text-2xl font-bold text-zinc-100">
                       {model.monthlyCost === 0 ? (
-                        <span className="text-emerald-400">Ücretsiz</span>
+                        <span className="text-emerald-400">{t('Ücretsiz')}</span>
                       ) : (
                         formatCurrency(model.monthlyCost)
                       )}
                       {model.monthlyCost > 0 && (
-                        <span className="ml-1 text-xs font-normal text-zinc-500">/ ay</span>
+                        <span className="ml-1 text-xs font-normal text-zinc-500">/ {t('ay')}</span>
                       )}
                     </div>
                     <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-zinc-800">
@@ -208,13 +210,13 @@ export default function CompareModal({
                     <div className="flex items-center justify-between border-b border-zinc-800/60 pb-2">
                       <span className="text-zinc-400">1M Input Token</span>
                       <span className="font-mono font-medium text-zinc-200">
-                        {formatTokenPrice(model.input_price_per_1m)}
+                        {formatTokenPrice(model.input_price_per_1m, t('Ücretsiz'))}
                       </span>
                     </div>
                     <div className="flex items-center justify-between border-b border-zinc-800/60 pb-2">
                       <span className="text-zinc-400">1M Output Token</span>
                       <span className="font-mono font-medium text-zinc-200">
-                        {formatTokenPrice(model.output_price_per_1m)}
+                        {formatTokenPrice(model.output_price_per_1m, t('Ücretsiz'))}
                       </span>
                     </div>
                     <div className="flex items-center justify-between border-b border-zinc-800/60 pb-2">
@@ -224,7 +226,7 @@ export default function CompareModal({
                       </span>
                     </div>
                     <div className="flex items-center justify-between border-b border-zinc-800/60 pb-2">
-                      <span className="text-zinc-400">Maks. Çıktı</span>
+                      <span className="text-zinc-400">{t('Maks. Çıktı')}</span>
                       <span className="font-mono font-medium text-zinc-200">
                         {model.max_completion_tokens
                           ? `${formatContext(model.max_completion_tokens)} token`
@@ -235,7 +237,7 @@ export default function CompareModal({
 
                   {/* Capabilities Matrix */}
                   <div className="mt-4">
-                    <div className="text-[11px] font-medium text-zinc-400 mb-2">Özellikler</div>
+                    <div className="text-[11px] font-medium text-zinc-400 mb-2">{t('Özellikler')}</div>
                     <div className="grid grid-cols-2 gap-1.5">
                       {ALL_CAPABILITIES.map((cap) => {
                         const supported = model.tags?.includes(cap);
@@ -275,7 +277,7 @@ export default function CompareModal({
                     rel="noopener noreferrer"
                     className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-zinc-700 bg-zinc-900 py-2.5 text-xs font-semibold text-zinc-100 transition hover:border-emerald-500/50 hover:bg-emerald-500/15 hover:text-emerald-300"
                   >
-                    {model.provider} API&apos;sine Git
+                    {model.provider} {t("API'sine Git")}
                     <ArrowUpRight className="h-3.5 w-3.5" />
                   </a>
                 </div>
