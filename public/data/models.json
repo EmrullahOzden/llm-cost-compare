@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T21:00:40.205829+00:00",
+  "updated_at": "2026-12-16T13:18:53.183799+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 436,
+  "total_models": 437,
   "providers": [
     "Aion Labs",
     "Amazon",
@@ -741,6 +741,24 @@
       "created": 1777000666
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.045,
+      "output_price_per_1m": 0.25,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-e…",
+      "created": 1792225624
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek V4.1 Flash",
       "provider": "DeepSeek",
@@ -757,24 +775,6 @@
       "modality": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters…",
       "created": 1789021285
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.036,
-      "output_price_per_1m": 0.5,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-e…",
-      "created": 1792225624
     },
     {
       "id": "deepseek/deepseek-v3.2-exp",
@@ -864,22 +864,6 @@
       "created": 1755779628
     },
     {
-      "id": "deepseek/deepseek-chat",
-      "name": "DeepSeek V3",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.32,
-      "output_price_per_1m": 0.89,
-      "context_length": 163840,
-      "max_completion_tokens": 16384,
-      "tags": [
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion to…",
-      "created": 1735241320
-    },
-    {
       "id": "deepseek/deepseek-chat-v3-0324",
       "name": "DeepSeek V3 0324",
       "provider": "DeepSeek",
@@ -913,6 +897,22 @@
       "created": 1758548275
     },
     {
+      "id": "deepseek/deepseek-chat",
+      "name": "DeepSeek V3",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.2574,
+      "output_price_per_1m": 1.0287,
+      "context_length": 163840,
+      "max_completion_tokens": 16000,
+      "tags": [
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion to…",
+      "created": 1735241320
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "name": "DeepSeek V4.1 Flash 1017 (TEE)",
       "provider": "DeepSeek",
@@ -935,8 +935,8 @@
       "name": "DeepSeek V4 Pro 0423",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.7032,
-      "output_price_per_1m": 1.5369,
+      "input_price_per_1m": 0.8882,
+      "output_price_per_1m": 1.5082,
       "context_length": 1048576,
       "max_completion_tokens": 393216,
       "tags": [
@@ -952,8 +952,8 @@
       "name": "DeepSeek V4 Pro 0813",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.55,
-      "output_price_per_1m": 2.0,
+      "input_price_per_1m": 0.66,
+      "output_price_per_1m": 1.98,
       "context_length": 1048576,
       "max_completion_tokens": 393216,
       "tags": [
@@ -1054,6 +1054,22 @@
       "created": 1774907286
     },
     {
+      "id": "google/lyria-4",
+      "name": "Lyria 4",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.0,
+      "output_price_per_1m": 0.0,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Free Tier"
+      ],
+      "modality": "text+audio->text+audio",
+      "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes)…",
+      "created": 1797376078
+    },
+    {
       "id": "google/gemma-4-26b-a4b-it:tee",
       "name": "Gemma 4 26B A4B  (TEE)",
       "provider": "Google",
@@ -1127,8 +1143,8 @@
       "name": "Gemma 4 26B A4B",
       "provider": "Google",
       "provider_slug": "google",
-      "input_price_per_1m": 0.0765,
-      "output_price_per_1m": 0.2295,
+      "input_price_per_1m": 0.09,
+      "output_price_per_1m": 0.27,
       "context_length": 262144,
       "max_completion_tokens": 235929,
       "tags": [
@@ -1873,24 +1889,6 @@
       "created": 1794326871
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Muse Ember 1.1 (free)",
-      "provider": "Meta",
-      "provider_slug": "meta",
-      "input_price_per_1m": 0.0,
-      "output_price_per_1m": 0.0,
-      "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Free Tier"
-      ],
-      "modality": "text+image+file+audio+video->text",
-      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding s…",
-      "created": 1796741635
-    },
-    {
       "id": "meta-llama/llama-3.1-8b-instruct",
       "name": "Llama 3.1 8B Instruct",
       "provider": "Meta",
@@ -1991,6 +1989,23 @@
       "created": 1743881519
     },
     {
+      "id": "meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "provider_slug": "meta",
+      "input_price_per_1m": 0.07,
+      "output_price_per_1m": 0.35,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file+audio+video->text",
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding s…",
+      "created": 1796741635
+    },
+    {
       "id": "meta/muse-ember",
       "name": "Muse Ember",
       "provider": "Meta",
@@ -1998,7 +2013,7 @@
       "input_price_per_1m": 0.1,
       "output_price_per_1m": 0.5,
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 524288,
       "tags": [
         "Vision",
         "Reasoning"
@@ -4303,6 +4318,24 @@
       "created": 1726704000
     },
     {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "name": "Qwen3.5-35B-A3B",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.065,
+      "output_price_per_1m": 0.75,
+      "context_length": 262144,
+      "max_completion_tokens": 131072,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model,…",
+      "created": 1772053822
+    },
+    {
       "id": "qwen/qwen3-coder-next",
       "name": "Qwen3 Coder Next",
       "provider": "Qwen",
@@ -4323,8 +4356,8 @@
       "name": "Qwen3.6 35B A3B",
       "provider": "Qwen",
       "provider_slug": "qwen",
-      "input_price_per_1m": 0.111,
-      "output_price_per_1m": 0.835,
+      "input_price_per_1m": 0.117,
+      "output_price_per_1m": 0.878,
       "context_length": 262144,
       "max_completion_tokens": 65536,
       "tags": [
@@ -4385,24 +4418,6 @@
       "modality": "text+image->text",
       "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets ge…",
       "created": 1758668687
-    },
-    {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "name": "Qwen3.5-35B-A3B",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.14,
-      "output_price_per_1m": 1.0,
-      "context_length": 262144,
-      "max_completion_tokens": 81920,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model,…",
-      "created": 1772053822
     },
     {
       "id": "qwen/qwen3.7-plus:batch",
@@ -5575,7 +5590,7 @@
     },
     {
       "id": "juice/juice-1",
-      "name": "Juice 1",
+      "name": "MagicPath: Juice 1",
       "provider": "Juice",
       "provider_slug": "juice",
       "input_price_per_1m": 4.0,
@@ -5586,8 +5601,8 @@
         "Vision"
       ],
       "modality": "text+image->text",
-      "description": "Juice 1 is a design model from Juice. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
-      "created": 1797356423
+      "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+      "created": 1797368414
     },
     {
       "id": "kt/midm-k-3.0-pro",
@@ -5675,8 +5690,8 @@
       "name": "MiniMax M3.1 Flash",
       "provider": "MiniMax",
       "provider_slug": "minimax",
-      "input_price_per_1m": 0.075,
-      "output_price_per_1m": 0.3,
+      "input_price_per_1m": 0.15,
+      "output_price_per_1m": 0.6,
       "context_length": 1048576,
       "max_completion_tokens": 524288,
       "tags": [
@@ -6609,7 +6624,7 @@
       "input_price_per_1m": 1.0,
       "output_price_per_1m": 2.7,
       "context_length": 1048576,
-      "max_completion_tokens": 64000,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning"
@@ -6775,8 +6790,8 @@
       "name": "Thinking Machines: Inkling 2 Small",
       "provider": "Thinkingmachines",
       "provider_slug": "thinkingmachines",
-      "input_price_per_1m": 0.3,
-      "output_price_per_1m": 1.0,
+      "input_price_per_1m": 0.15,
+      "output_price_per_1m": 0.5,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "tags": [
@@ -6860,8 +6875,8 @@
       "name": "Solar Mini 4.5",
       "provider": "Upstage",
       "provider_slug": "upstage",
-      "input_price_per_1m": 0.01,
-      "output_price_per_1m": 0.04,
+      "input_price_per_1m": 0.03,
+      "output_price_per_1m": 0.12,
       "context_length": 524288,
       "max_completion_tokens": 131072,
       "tags": [
@@ -7283,23 +7298,6 @@
       "created": 1775578025
     },
     {
-      "id": "z-ai/glm-5.1",
-      "name": "GLM 5.1",
-      "provider": "Z.ai",
-      "provider_slug": "z-ai",
-      "input_price_per_1m": 0.9394,
-      "output_price_per_1m": 2.9524,
-      "context_length": 204800,
-      "max_completion_tokens": 131072,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactio…",
-      "created": 1775578025
-    },
-    {
       "id": "z-ai/glm-5",
       "name": "GLM 5",
       "provider": "Z.ai",
@@ -7350,6 +7348,23 @@
       "modality": "text+image+video->text",
       "description": "GLM-5V-Turbo is Z.ai’s first native multimodal agent foundation model, built for vision-based coding and agent-driven tasks. It natively handles image, video, and text inputs, exc…",
       "created": 1775061458
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "name": "GLM 5.1",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 1.4,
+      "output_price_per_1m": 4.4,
+      "context_length": 204800,
+      "max_completion_tokens": 131072,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactio…",
+      "created": 1775578025
     },
     {
       "id": "z-ai/glm-5.4",
