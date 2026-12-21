@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T07:46:08.099764+00:00",
+  "updated_at": "2026-12-21T08:37:03.765986+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 442,
+  "total_models": 443,
   "providers": [
     "Aion Labs",
     "Amazon",
@@ -695,10 +695,10 @@
       "name": "DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.05,
-      "output_price_per_1m": 0.15,
+      "input_price_per_1m": 0.045,
+      "output_price_per_1m": 0.191,
       "context_length": 1048576,
-      "max_completion_tokens": 384000,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning",
@@ -761,24 +761,6 @@
       "created": 1792225624
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek V4.1 Flash",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.05,
-      "output_price_per_1m": 0.48,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters…",
-      "created": 1789021285
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
@@ -829,6 +811,24 @@
       "modality": "text->text",
       "description": "DeepSeek-V3.2-Exp is an experimental large language model released by DeepSeek as an intermediate step between V3.1 and future architectures. It introduces DeepSeek Sparse Attenti…",
       "created": 1759150481
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.13,
+      "output_price_per_1m": 0.59,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters…",
+      "created": 1789021285
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -955,7 +955,7 @@
       "name": "DeepSeek V4 Pro 0423",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.8812,
+      "input_price_per_1m": 0.8882,
       "output_price_per_1m": 1.5082,
       "context_length": 1048576,
       "max_completion_tokens": 393216,
@@ -966,23 +966,6 @@
       "modality": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is design…",
       "created": 1777000679
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.66,
-      "output_price_per_1m": 1.98,
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "created": 1786549364
     },
     {
       "id": "deepseek/deepseek-r1-0528",
@@ -1000,6 +983,23 @@
       "modality": "text->text",
       "description": "May 28th update to the [original DeepSeek R1](/deepseek/deepseek-r1) Performance on par with [OpenAI o1](/openai/o1), but open-sourced and with fully open reasoning tokens. It's 6…",
       "created": 1748455170
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 1.32,
+      "output_price_per_1m": 3.96,
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+      "created": 1786549364
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -1142,12 +1142,29 @@
       "created": 1741902625
     },
     {
+      "id": "google/gemma-3-27b-it",
+      "name": "Gemma 3 27B",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.08,
+      "output_price_per_1m": 0.16,
+      "context_length": 131072,
+      "max_completion_tokens": 16384,
+      "tags": [
+        "Vision",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
+      "created": 1741756359
+    },
+    {
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B",
       "provider": "Google",
       "provider_slug": "google",
-      "input_price_per_1m": 0.0562,
-      "output_price_per_1m": 0.1688,
+      "input_price_per_1m": 0.075,
+      "output_price_per_1m": 0.225,
       "context_length": 262144,
       "max_completion_tokens": 235929,
       "tags": [
@@ -1193,23 +1210,6 @@
       "modality": "text+image+file+audio+video->text",
       "description": "Gemini 2.5 Flash-Lite is a lightweight reasoning model in the Gemini 2.5 family, optimized for ultra-low latency and cost efficiency. It offers improved throughput, faster token g…",
       "created": 1753200276
-    },
-    {
-      "id": "google/gemma-3-27b-it",
-      "name": "Gemma 3 27B",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.08,
-      "output_price_per_1m": 0.45,
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "tags": [
-        "Vision",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
-      "created": 1741756359
     },
     {
       "id": "google/gemma-4-31b-it",
@@ -1491,7 +1491,7 @@
       "input_price_per_1m": 0.5,
       "output_price_per_1m": 3.0,
       "context_length": 131072,
-      "max_completion_tokens": 32768,
+      "max_completion_tokens": 58982,
       "tags": [
         "Vision",
         "Reasoning"
@@ -4324,22 +4324,6 @@
       "created": 1789959954
     },
     {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "name": "Qwen3 235B A22B Instruct 2507",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.09,
-      "output_price_per_1m": 0.55,
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "tags": [
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward p…",
-      "created": 1753119555
-    },
-    {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen3 Coder 30B A3B Instruct",
       "provider": "Qwen",
@@ -4389,6 +4373,24 @@
       "created": 1726704000
     },
     {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "name": "Qwen3.5-35B-A3B",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.065,
+      "output_price_per_1m": 0.75,
+      "context_length": 262144,
+      "max_completion_tokens": 131072,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model,…",
+      "created": 1772053822
+    },
+    {
       "id": "qwen/qwen3-coder-next",
       "name": "Qwen3 Coder Next",
       "provider": "Qwen",
@@ -4403,6 +4405,22 @@
       "modality": "text->text",
       "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and onl…",
       "created": 1770164101
+    },
+    {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen3 235B A22B Instruct 2507",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.14,
+      "output_price_per_1m": 0.8,
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "tags": [
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward p…",
+      "created": 1753119555
     },
     {
       "id": "qwen/qwen3-vl-8b-instruct",
@@ -4456,24 +4474,6 @@
       "created": 1738409840
     },
     {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "name": "Qwen3.5-35B-A3B",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.15,
-      "output_price_per_1m": 1.0,
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model,…",
-      "created": 1772053822
-    },
-    {
       "id": "qwen/qwen3.7-plus:batch",
       "name": "Qwen3.7 Plus (batch)",
       "provider": "Qwen",
@@ -4522,6 +4522,24 @@
       "modality": "text->text",
       "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks ac…",
       "created": 1757612213
+    },
+    {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen3.8 27B (TEE)",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.04,
+      "output_price_per_1m": 1.25,
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent task…",
+      "created": 1786722910
     },
     {
       "id": "qwen/qwen3-coder",
@@ -4574,24 +4592,6 @@
       "modality": "text+image->text",
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensi…",
       "created": 1780491783
-    },
-    {
-      "id": "qwen/qwen3.8-27b:tee",
-      "name": "Qwen3.8 27B (TEE)",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.075,
-      "output_price_per_1m": 1.56,
-      "context_length": 262144,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent task…",
-      "created": 1786722910
     },
     {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -5260,12 +5260,12 @@
       "created": 1764696672
     },
     {
-      "id": "amazon/ergo-1.0",
-      "name": "Amazon Ergo",
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.78,
-      "output_price_per_1m": 2.34,
+      "input_price_per_1m": 0.85,
+      "output_price_per_1m": 2.65,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
@@ -5276,12 +5276,12 @@
       "created": 1796147413
     },
     {
-      "id": "amazon/ergo-1.0:tee",
-      "name": "Amazon Ergo (TEE)",
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.85,
-      "output_price_per_1m": 2.65,
+      "input_price_per_1m": 1.0,
+      "output_price_per_1m": 3.0,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
@@ -5880,7 +5880,7 @@
       "input_price_per_1m": 0.6,
       "output_price_per_1m": 3.0,
       "context_length": 262144,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 235929,
       "tags": [
         "Vision",
         "Reasoning",
@@ -5949,10 +5949,10 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "Moonshot AI",
       "provider_slug": "moonshotai",
-      "input_price_per_1m": 0.207,
-      "output_price_per_1m": 8.1,
+      "input_price_per_1m": 0.2298,
+      "output_price_per_1m": 8.991,
       "context_length": 1048576,
-      "max_completion_tokens": 693000,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning",
@@ -6187,10 +6187,10 @@
       "name": "Nemotron 3.5 Lightning",
       "provider": "NVIDIA",
       "provider_slug": "nvidia",
-      "input_price_per_1m": 0.02,
-      "output_price_per_1m": 0.096,
+      "input_price_per_1m": 0.025,
+      "output_price_per_1m": 0.1,
       "context_length": 262144,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 235929,
       "tags": [
         "Reasoning",
         "Open-Source"
@@ -6944,6 +6944,23 @@
       "created": 1794261847
     },
     {
+      "id": "thinkingmachines/inkling-2-small:tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "provider": "Thinkingmachines",
+      "provider_slug": "thinkingmachines",
+      "input_price_per_1m": 0.3,
+      "output_price_per_1m": 1.0,
+      "context_length": 524288,
+      "max_completion_tokens": 471859,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image->text",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in…",
+      "created": 1794261847
+    },
+    {
       "id": "thinkingmachines/inkling-small:batch",
       "name": "Thinking Machines: Inkling Small (batch)",
       "provider": "Thinkingmachines",
@@ -7266,23 +7283,6 @@
       "created": 1753471258
     },
     {
-      "id": "z-ai/glm-5.3",
-      "name": "GLM 5.3",
-      "provider": "Z.ai",
-      "provider_slug": "z-ai",
-      "input_price_per_1m": 0.0697,
-      "output_price_per_1m": 1.4,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context…",
-      "created": 1787086655
-    },
-    {
       "id": "z-ai/glm-5.3:batch",
       "name": "GLM 5.3 (batch)",
       "provider": "Z.ai",
@@ -7334,6 +7334,23 @@
       "modality": "text+image+video->text",
       "description": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds l…",
       "created": 1793626154
+    },
+    {
+      "id": "z-ai/glm-5.3",
+      "name": "GLM 5.3",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 0.0774,
+      "output_price_per_1m": 1.554,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context…",
+      "created": 1787086655
     },
     {
       "id": "z-ai/glm-4.7",
@@ -7408,27 +7425,10 @@
       "name": "GLM 5.1",
       "provider": "Z.ai",
       "provider_slug": "z-ai",
-      "input_price_per_1m": 0.94,
-      "output_price_per_1m": 2.95,
+      "input_price_per_1m": 0.966,
+      "output_price_per_1m": 3.036,
       "context_length": 204800,
-      "max_completion_tokens": 65535,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactio…",
-      "created": 1775578025
-    },
-    {
-      "id": "z-ai/glm-5.1:tee",
-      "name": "GLM 5.1 (TEE)",
-      "provider": "Z.ai",
-      "provider_slug": "z-ai",
-      "input_price_per_1m": 0.94,
-      "output_price_per_1m": 2.95,
-      "context_length": 202752,
-      "max_completion_tokens": 65535,
+      "max_completion_tokens": 128000,
       "tags": [
         "Reasoning",
         "Open-Source"
@@ -7454,6 +7454,23 @@
       "modality": "text+image+video->text",
       "description": "GLM-5V-Turbo is Z.ai’s first native multimodal agent foundation model, built for vision-based coding and agent-driven tasks. It natively handles image, video, and text inputs, exc…",
       "created": 1775061458
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "GLM 5.1 (TEE)",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 1.25,
+      "output_price_per_1m": 4.0,
+      "context_length": 202752,
+      "max_completion_tokens": 65535,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactio…",
+      "created": 1775578025
     },
     {
       "id": "z-ai/glm-5.4",
