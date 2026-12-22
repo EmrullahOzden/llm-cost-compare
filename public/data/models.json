@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T08:37:03.765986+00:00",
+  "updated_at": "2026-12-22T08:38:30.201856+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 443,
+  "total_models": 449,
   "providers": [
     "Aion Labs",
     "Amazon",
@@ -48,6 +48,7 @@
     "Sao10k",
     "Scaledown",
     "StepFun",
+    "Subquadratic",
     "Tencent",
     "Thedrummer",
     "Thinkingmachines",
@@ -230,6 +231,23 @@
       "created": 1790618686
     },
     {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "provider_slug": "anthropic",
+      "input_price_per_1m": 2.0,
+      "output_price_per_1m": 10.0,
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file->text",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthrop…",
+      "created": 1797877358
+    },
+    {
       "id": "anthropic/claude-opus-4.5:batch",
       "name": "Claude Opus 4.5 (batch)",
       "provider": "Anthropic",
@@ -381,6 +399,23 @@
       "modality": "text+image+file->text",
       "description": "Claude Opus 5.5 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5. It is particularly strong at multi-step cha…",
       "created": 1790094732
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "provider_slug": "anthropic",
+      "input_price_per_1m": 4.0,
+      "output_price_per_1m": 20.0,
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file->text",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a lar…",
+      "created": 1797877359
     },
     {
       "id": "anthropic/claude-fable-5:batch",
@@ -696,7 +731,7 @@
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
       "input_price_per_1m": 0.045,
-      "output_price_per_1m": 0.191,
+      "output_price_per_1m": 0.182,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "tags": [
@@ -766,7 +801,7 @@
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
       "input_price_per_1m": 0.034,
-      "output_price_per_1m": 0.6,
+      "output_price_per_1m": 0.46,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "tags": [
@@ -1090,6 +1125,23 @@
       "created": 1797376078
     },
     {
+      "id": "google/gemma-3-4b-it",
+      "name": "Gemma 3 4B",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.04,
+      "output_price_per_1m": 0.05,
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "tags": [
+        "Vision",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
+      "created": 1741905510
+    },
+    {
       "id": "google/gemma-4-26b-a4b-it:tee",
       "name": "Gemma 4 26B A4B  (TEE)",
       "provider": "Google",
@@ -1106,23 +1158,6 @@
       "modality": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — del…",
       "created": 1775227989
-    },
-    {
-      "id": "google/gemma-3-4b-it",
-      "name": "Gemma 3 4B",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.05,
-      "output_price_per_1m": 0.1,
-      "context_length": 131072,
-      "max_completion_tokens": 16384,
-      "tags": [
-        "Vision",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
-      "created": 1741905510
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -2620,23 +2655,6 @@
       "created": 1754414231
     },
     {
-      "id": "openai/gpt-oss-120b",
-      "name": "gpt-oss-120b",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "input_price_per_1m": 0.037,
-      "output_price_per_1m": 0.17,
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases.…",
-      "created": 1754414231
-    },
-    {
       "id": "openai/gpt-6-luna:batch",
       "name": "GPT-6 Luna (batch)",
       "provider": "OpenAI",
@@ -2685,6 +2703,23 @@
       "modality": "text+image+file->text",
       "description": "GPT-4o mini is OpenAI's newest model after [GPT-4 Omni](/models/openai/gpt-4o), supporting both text and image inputs with text outputs. As their most advanced small model, it is…",
       "created": 1721260800
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "input_price_per_1m": 0.09,
+      "output_price_per_1m": 0.36,
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases.…",
+      "created": 1754414231
     },
     {
       "id": "openai/gpt-5-nano",
@@ -4113,6 +4148,22 @@
       "created": 1777051896
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "input_price_per_1m": 40.0,
+      "output_price_per_1m": 200.0,
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "tags": [
+        "Reasoning"
+      ],
+      "modality": "text->text",
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnera…",
+      "created": 1797888342
+    },
+    {
       "id": "qwen/qwen3.7-flash",
       "name": "Qwen3.7 Flash",
       "provider": "Qwen",
@@ -5231,8 +5282,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.5,
-      "output_price_per_1m": 1.5,
+      "input_price_per_1m": 0.44,
+      "output_price_per_1m": 1.332,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
@@ -5411,8 +5462,8 @@
       "name": "Venice: Uncensored",
       "provider": "Cognitivecomputations",
       "provider_slug": "cognitivecomputations",
-      "input_price_per_1m": 0.2,
-      "output_price_per_1m": 0.9,
+      "input_price_per_1m": 0.1,
+      "output_price_per_1m": 0.45,
       "context_length": 128000,
       "max_completion_tokens": 8192,
       "tags": [],
@@ -5863,7 +5914,7 @@
       "input_price_per_1m": 0.8,
       "output_price_per_1m": 3.1,
       "context_length": 1048576,
-      "max_completion_tokens": 524288,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning"
@@ -6015,6 +6066,24 @@
       "modality": "text+image+video->text",
       "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is pa…",
       "created": 1784215858
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "provider": "Moonshot AI",
+      "provider_slug": "moonshotai",
+      "input_price_per_1m": 4.0,
+      "output_price_per_1m": 20.0,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizo…",
+      "created": 1792778188
     },
     {
       "id": "morph/morph-v3-large:batch",
@@ -6775,6 +6844,23 @@
       "created": 1796019325
     },
     {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "provider": "Subquadratic",
+      "provider_slug": "subquadratic",
+      "input_price_per_1m": 0.05,
+      "output_price_per_1m": 0.25,
+      "context_length": 4194304,
+      "max_completion_tokens": 32768,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file->text",
+      "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools…",
+      "created": 1797869677
+    },
+    {
       "id": "tencent/hy-mt2-1.8b",
       "name": "Hy-MT2-1.8B",
       "provider": "Tencent",
@@ -7195,24 +7281,6 @@
       "created": 1787752741
     },
     {
-      "id": "z-ai/glm-5.3-flash",
-      "name": "GLM 5.3 Flash",
-      "provider": "Z.ai",
-      "provider_slug": "z-ai",
-      "input_price_per_1m": 0.042,
-      "output_price_per_1m": 0.184,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains…",
-      "created": 1787752741
-    },
-    {
       "id": "z-ai/glm-4.7-flash",
       "name": "GLM 4.7 Flash",
       "provider": "Z.ai",
@@ -7236,6 +7304,24 @@
       "provider_slug": "z-ai",
       "input_price_per_1m": 0.08,
       "output_price_per_1m": 0.5,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains…",
+      "created": 1787752741
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 0.11,
+      "output_price_per_1m": 0.6,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "tags": [
@@ -7506,6 +7592,23 @@
       "modality": "text->text",
       "description": "GLM-5.3-Prime is the high-speed variant of Z.ai's GLM-5.3, inheriting its full capabilities while delivering 1.5–2× the output throughput through inference acceleration. It suppor…",
       "created": 1790199651
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "GLM 5.3 (TEE)",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 1.8,
+      "output_price_per_1m": 5.75,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context…",
+      "created": 1787086655
     }
   ]
 }
