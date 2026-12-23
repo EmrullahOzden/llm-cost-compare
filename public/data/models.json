@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:38:30.201856+00:00",
+  "updated_at": "2026-12-23T08:32:12.912973+00:00",
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 449,
   "providers": [
@@ -30,7 +30,6 @@
     "Motif Technologies",
     "NVIDIA",
     "Nex Agi",
-    "Nous Research",
     "OpenAI",
     "Particle AI",
     "Perceptron",
@@ -163,6 +162,23 @@
       "created": 1790618686
     },
     {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Claude Sonnet 5.6 (batch)",
+      "provider": "Anthropic",
+      "provider_slug": "anthropic",
+      "input_price_per_1m": 1.0,
+      "output_price_per_1m": 5.0,
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file->text",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthrop…",
+      "created": 1797877358
+    },
+    {
       "id": "anthropic/claude-sonnet-4.6:batch",
       "name": "Claude Sonnet 4.6 (batch)",
       "provider": "Anthropic",
@@ -195,6 +211,23 @@
       "modality": "text+image+file->text",
       "description": "Claude Opus 5.5 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5. It is particularly strong at multi-step cha…",
       "created": 1790094732
+    },
+    {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Claude Opus 5.6 (batch)",
+      "provider": "Anthropic",
+      "provider_slug": "anthropic",
+      "input_price_per_1m": 2.0,
+      "output_price_per_1m": 10.0,
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file->text",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a lar…",
+      "created": 1797877359
     },
     {
       "id": "anthropic/claude-sonnet-5",
@@ -673,6 +706,42 @@
       "created": 1754411591
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.019,
+      "output_price_per_1m": 0.13,
+      "context_length": 1048576,
+      "max_completion_tokens": 4096,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
+      "created": 1797250980
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.035,
+      "output_price_per_1m": 0.133,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
+      "created": 1797250980
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
       "name": "DeepSeek V4.1 Flash 1017 (batch)",
       "provider": "DeepSeek",
@@ -726,24 +795,6 @@
       "created": 1789021285
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.045,
-      "output_price_per_1m": 0.182,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
-      "created": 1797250980
-    },
-    {
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "provider": "DeepSeek",
@@ -794,24 +845,6 @@
       "modality": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-e…",
       "created": 1792225624
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.034,
-      "output_price_per_1m": 0.46,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
-      "created": 1797250980
     },
     {
       "id": "deepseek/deepseek-v3.2",
@@ -1621,6 +1654,23 @@
       "created": 1791300825
     },
     {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Nano Banana 3 (batch)",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.75,
+      "output_price_per_1m": 3.75,
+      "context_length": 131072,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image->text+image",
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional…",
+      "created": 1796749366
+    },
+    {
       "id": "google/gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
       "provider": "Google",
@@ -2068,7 +2118,7 @@
       "input_price_per_1m": 0.1,
       "output_price_per_1m": 0.5,
       "context_length": 1048576,
-      "max_completion_tokens": 524288,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning"
@@ -3910,23 +3960,6 @@
       "created": 1777051893
     },
     {
-      "id": "openai/gpt-5.6-sol",
-      "name": "GPT-5.6 Sol",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "input_price_per_1m": 5.0,
-      "output_price_per_1m": 30.0,
-      "context_length": 1050000,
-      "max_completion_tokens": 128000,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file->text",
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and mul…",
-      "created": 1783590850
-    },
-    {
       "id": "openai/gpt-5.6-sol-pro",
       "name": "GPT-5.6 Sol Pro",
       "provider": "OpenAI",
@@ -3942,6 +3975,23 @@
       "modality": "text+image+file->text",
       "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on…",
       "created": 1783590854
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "input_price_per_1m": 5.5,
+      "output_price_per_1m": 33.0,
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file->text",
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and mul…",
+      "created": 1783590850
     },
     {
       "id": "openai/gpt-6.2-astra",
@@ -4424,24 +4474,6 @@
       "created": 1726704000
     },
     {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "name": "Qwen3.5-35B-A3B",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.065,
-      "output_price_per_1m": 0.75,
-      "context_length": 262144,
-      "max_completion_tokens": 131072,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model,…",
-      "created": 1772053822
-    },
-    {
       "id": "qwen/qwen3-coder-next",
       "name": "Qwen3 Coder Next",
       "provider": "Qwen",
@@ -4525,6 +4557,24 @@
       "created": 1738409840
     },
     {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "name": "Qwen3.5-35B-A3B",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.15,
+      "output_price_per_1m": 1.0,
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model,…",
+      "created": 1772053822
+    },
+    {
       "id": "qwen/qwen3.7-plus:batch",
       "name": "Qwen3.7 Plus (batch)",
       "provider": "Qwen",
@@ -4563,10 +4613,10 @@
       "name": "Qwen3 Next 80B A3B Instruct",
       "provider": "Qwen",
       "provider_slug": "qwen",
-      "input_price_per_1m": 0.1,
+      "input_price_per_1m": 0.09,
       "output_price_per_1m": 1.1,
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 16384,
       "tags": [
         "Open-Source"
       ],
@@ -4582,7 +4632,7 @@
       "input_price_per_1m": 0.04,
       "output_price_per_1m": 1.25,
       "context_length": 262144,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 235929,
       "tags": [
         "Vision",
         "Reasoning",
@@ -5282,8 +5332,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.44,
-      "output_price_per_1m": 1.332,
+      "input_price_per_1m": 0.448,
+      "output_price_per_1m": 1.357,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
@@ -5614,22 +5664,6 @@
       "modality": "text->text",
       "description": "Granite 4.2 8B is a dense reasoning model from IBM. It is suited for mathematics, code generation, multilingual dialogue, and agentic workflows that need multi-step reasoning. It…",
       "created": 1788206780
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "Ling 3.0 Flash",
-      "provider": "Inclusionai",
-      "provider_slug": "inclusionai",
-      "input_price_per_1m": 0.021,
-      "output_price_per_1m": 0.063,
-      "context_length": 262144,
-      "max_completion_tokens": 32768,
-      "tags": [
-        "Reasoning"
-      ],
-      "modality": "text->text",
-      "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and p…",
-      "created": 1784818580
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -6000,8 +6034,8 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "Moonshot AI",
       "provider_slug": "moonshotai",
-      "input_price_per_1m": 0.2298,
-      "output_price_per_1m": 8.991,
+      "input_price_per_1m": 0.3,
+      "output_price_per_1m": 8.0,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "tags": [
@@ -6161,23 +6195,6 @@
       "created": 1797504610
     },
     {
-      "id": "nousresearch/hermes-4-405b",
-      "name": "Hermes 4 405B",
-      "provider": "Nous Research",
-      "provider_slug": "nousresearch",
-      "input_price_per_1m": 1.0,
-      "output_price_per_1m": 3.0,
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to delibera…",
-      "created": 1756235463
-    },
-    {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "name": "Nemotron 3 Nano Omni (free)",
       "provider": "NVIDIA",
@@ -6269,23 +6286,6 @@
       "created": 1786452751
     },
     {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "Nemotron 3 Nano 30B A3B",
-      "provider": "NVIDIA",
-      "provider_slug": "nvidia",
-      "input_price_per_1m": 0.06,
-      "output_price_per_1m": 0.24,
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is full…",
-      "created": 1765731275
-    },
-    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "name": "Nemotron 3 Super",
       "provider": "NVIDIA",
@@ -6336,6 +6336,24 @@
       "modality": "text->text",
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba…",
       "created": 1780551208
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle-1 (free)",
+      "provider": "Particle AI",
+      "provider_slug": "particle-ai",
+      "input_price_per_1m": 0.0,
+      "output_price_per_1m": 0.0,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Free Tier"
+      ],
+      "modality": "text+image->text",
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows,…",
+      "created": 1793207893
     },
     {
       "id": "particle-ai/particle-1",
@@ -6762,22 +6780,6 @@
       "created": 1796133865
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "Toolcall Fast (free)",
-      "provider": "Scaledown",
-      "provider_slug": "scaledown",
-      "input_price_per_1m": 0.0,
-      "output_price_per_1m": 0.0,
-      "context_length": 100000,
-      "max_completion_tokens": 90000,
-      "tags": [
-        "Free Tier"
-      ],
-      "modality": "text->text",
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tool…",
-      "created": 1797356898
-    },
-    {
       "id": "scaledown/extract",
       "name": "Extract",
       "provider": "Scaledown",
@@ -6983,8 +6985,8 @@
       "name": "Thinking Machines: Inkling 2 Mini",
       "provider": "Thinkingmachines",
       "provider_slug": "thinkingmachines",
-      "input_price_per_1m": 0.0248,
-      "output_price_per_1m": 0.099,
+      "input_price_per_1m": 0.06,
+      "output_price_per_1m": 0.24,
       "context_length": 1048576,
       "max_completion_tokens": 65536,
       "tags": [
@@ -7281,6 +7283,24 @@
       "created": 1787752741
     },
     {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 0.075,
+      "output_price_per_1m": 0.25,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains…",
+      "created": 1787752741
+    },
+    {
       "id": "z-ai/glm-4.7-flash",
       "name": "GLM 4.7 Flash",
       "provider": "Z.ai",
@@ -7304,24 +7324,6 @@
       "provider_slug": "z-ai",
       "input_price_per_1m": 0.08,
       "output_price_per_1m": 0.5,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains…",
-      "created": 1787752741
-    },
-    {
-      "id": "z-ai/glm-5.3-flash",
-      "name": "GLM 5.3 Flash",
-      "provider": "Z.ai",
-      "provider_slug": "z-ai",
-      "input_price_per_1m": 0.11,
-      "output_price_per_1m": 0.6,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "tags": [
