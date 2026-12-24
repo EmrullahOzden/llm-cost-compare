@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T08:32:12.912973+00:00",
+  "updated_at": "2026-12-24T08:31:18.802704+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 449,
+  "total_models": 451,
   "providers": [
     "Aion Labs",
     "Amazon",
@@ -710,10 +710,10 @@
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.019,
-      "output_price_per_1m": 0.13,
+      "input_price_per_1m": 0.02,
+      "output_price_per_1m": 0.1,
       "context_length": 1048576,
-      "max_completion_tokens": 4096,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning",
@@ -987,10 +987,10 @@
       "name": "DeepSeek V4.1 Flash 1017 (TEE)",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.3,
-      "output_price_per_1m": 1.2,
+      "input_price_per_1m": 0.21,
+      "output_price_per_1m": 1.1,
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65536,
       "tags": [
         "Vision",
         "Reasoning",
@@ -1005,10 +1005,10 @@
       "name": "DeepSeek V4.1 Flash 1214 (TEE)",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.55,
-      "output_price_per_1m": 1.4,
+      "input_price_per_1m": 0.21,
+      "output_price_per_1m": 1.1,
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 65536,
       "tags": [
         "Vision",
         "Reasoning",
@@ -1023,8 +1023,8 @@
       "name": "DeepSeek V4 Pro 0423",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.8882,
-      "output_price_per_1m": 1.5082,
+      "input_price_per_1m": 0.89,
+      "output_price_per_1m": 1.5016,
       "context_length": 1048576,
       "max_completion_tokens": 393216,
       "tags": [
@@ -1158,23 +1158,6 @@
       "created": 1797376078
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "name": "Gemma 3 4B",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.04,
-      "output_price_per_1m": 0.05,
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "tags": [
-        "Vision",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
-      "created": 1741905510
-    },
-    {
       "id": "google/gemma-4-26b-a4b-it:tee",
       "name": "Gemma 4 26B A4B  (TEE)",
       "provider": "Google",
@@ -1191,6 +1174,23 @@
       "modality": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — del…",
       "created": 1775227989
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "name": "Gemma 3 4B",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.05,
+      "output_price_per_1m": 0.1,
+      "context_length": 131072,
+      "max_completion_tokens": 16384,
+      "tags": [
+        "Vision",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
+      "created": 1741905510
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -2032,10 +2032,10 @@
       "name": "Llama 3.1 8B Instruct",
       "provider": "Meta",
       "provider_slug": "meta-llama",
-      "input_price_per_1m": 0.05,
-      "output_price_per_1m": 0.08,
+      "input_price_per_1m": 0.02,
+      "output_price_per_1m": 0.04,
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "tags": [
         "Open-Source"
       ],
@@ -2118,7 +2118,7 @@
       "input_price_per_1m": 0.1,
       "output_price_per_1m": 0.5,
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 524288,
       "tags": [
         "Vision",
         "Reasoning"
@@ -4561,10 +4561,10 @@
       "name": "Qwen3.5-35B-A3B",
       "provider": "Qwen",
       "provider_slug": "qwen",
-      "input_price_per_1m": 0.15,
+      "input_price_per_1m": 0.14,
       "output_price_per_1m": 1.0,
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 81920,
       "tags": [
         "Vision",
         "Reasoning",
@@ -5332,8 +5332,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.448,
-      "output_price_per_1m": 1.357,
+      "input_price_per_1m": 0.485,
+      "output_price_per_1m": 1.466,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
@@ -5765,8 +5765,8 @@
       "name": "MagicPath: Juice 1",
       "provider": "Juice",
       "provider_slug": "juice",
-      "input_price_per_1m": 3.2,
-      "output_price_per_1m": 17.6,
+      "input_price_per_1m": 4.0,
+      "output_price_per_1m": 22.0,
       "context_length": 32000,
       "max_completion_tokens": 28800,
       "tags": [
@@ -6812,6 +6812,20 @@
       "created": 1791893360
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "name": "Toolcall Fast",
+      "provider": "Scaledown",
+      "provider_slug": "scaledown",
+      "input_price_per_1m": 0.04,
+      "output_price_per_1m": 0.0,
+      "context_length": 100000,
+      "max_completion_tokens": 90000,
+      "tags": [],
+      "modality": "text->text",
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tool…",
+      "created": 1797356898
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "name": "Step 3.7 Flash",
       "provider": "StepFun",
@@ -6863,6 +6877,40 @@
       "created": 1797869677
     },
     {
+      "id": "tencent/hy4-flash",
+      "name": "Hy4 flash",
+      "provider": "Tencent",
+      "provider_slug": "tencent",
+      "input_price_per_1m": 0.035,
+      "output_price_per_1m": 0.1405,
+      "context_length": 1048576,
+      "max_completion_tokens": 471859,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image->text",
+      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency a…",
+      "created": 1794838706
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "name": "Hy4.1 flash",
+      "provider": "Tencent",
+      "provider_slug": "tencent",
+      "input_price_per_1m": 0.035,
+      "output_price_per_1m": 0.1405,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image->text",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It a…",
+      "created": 1798084902
+    },
+    {
       "id": "tencent/hy-mt2-1.8b",
       "name": "Hy-MT2-1.8B",
       "provider": "Tencent",
@@ -6875,23 +6923,6 @@
       "modality": "text->text",
       "description": "Hy-MT2-1.8B is a compact 1.8B-parameter translation model from Tencent. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for stru…",
       "created": 1787231581
-    },
-    {
-      "id": "tencent/hy4-flash",
-      "name": "Hy4 flash",
-      "provider": "Tencent",
-      "provider_slug": "tencent",
-      "input_price_per_1m": 0.07,
-      "output_price_per_1m": 0.281,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image->text",
-      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency a…",
-      "created": 1794838706
     },
     {
       "id": "tencent/hy-mt2-30b-a3b",
@@ -6985,8 +7016,8 @@
       "name": "Thinking Machines: Inkling 2 Mini",
       "provider": "Thinkingmachines",
       "provider_slug": "thinkingmachines",
-      "input_price_per_1m": 0.06,
-      "output_price_per_1m": 0.24,
+      "input_price_per_1m": 0.0248,
+      "output_price_per_1m": 0.099,
       "context_length": 1048576,
       "max_completion_tokens": 65536,
       "tags": [
