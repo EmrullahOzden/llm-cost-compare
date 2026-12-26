@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T08:46:45.453919+00:00",
+  "updated_at": "2026-12-26T08:23:44.005180+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 450,
+  "total_models": 452,
   "providers": [
     "Aion Labs",
     "Amazon",
@@ -724,6 +724,24 @@
       "created": 1797250980
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.026,
+      "output_price_per_1m": 0.151,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
+      "created": 1797250980
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
       "name": "DeepSeek V4.1 Flash 1017 (batch)",
       "provider": "DeepSeek",
@@ -740,24 +758,6 @@
       "modality": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-e…",
       "created": 1792225624
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.027,
-      "output_price_per_1m": 0.159,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
-      "created": 1797250980
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
@@ -833,10 +833,10 @@
       "name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.098,
-      "output_price_per_1m": 0.294,
+      "input_price_per_1m": 0.045,
+      "output_price_per_1m": 0.25,
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning",
@@ -1198,7 +1198,7 @@
       "provider": "Google",
       "provider_slug": "google",
       "input_price_per_1m": 0.069,
-      "output_price_per_1m": 0.115,
+      "output_price_per_1m": 0.116,
       "context_length": 262144,
       "max_completion_tokens": 16384,
       "tags": [
@@ -1228,6 +1228,24 @@
       "created": 1741902625
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.0562,
+      "output_price_per_1m": 0.1688,
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — del…",
+      "created": 1775227989
+    },
+    {
       "id": "google/gemma-3-27b-it",
       "name": "Gemma 3 27B",
       "provider": "Google",
@@ -1243,24 +1261,6 @@
       "modality": "text+image->text",
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
       "created": 1741756359
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.075,
-      "output_price_per_1m": 0.225,
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — del…",
-      "created": 1775227989
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -2286,7 +2286,7 @@
       "input_price_per_1m": 1.25,
       "output_price_per_1m": 4.25,
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 262144,
       "tags": [
         "Vision",
         "Reasoning"
@@ -4221,7 +4221,7 @@
       "input_price_per_1m": 0.03,
       "output_price_per_1m": 0.13,
       "context_length": 1000000,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 131072,
       "tags": [
         "Vision",
         "Reasoning",
@@ -4907,24 +4907,6 @@
       "created": 1777255064
     },
     {
-      "id": "qwen/qwen3.5-397b-a17b",
-      "name": "Qwen3.5 397B A17B",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.45,
-      "output_price_per_1m": 3.0,
-      "context_length": 262144,
-      "max_completion_tokens": 81920,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, ac…",
-      "created": 1771223018
-    },
-    {
       "id": "qwen/qwen3.6-27b",
       "name": "Qwen3.6 27B",
       "provider": "Qwen",
@@ -4941,6 +4923,24 @@
       "modality": "text+image+video->text",
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, imag…",
       "created": 1777255064
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "name": "Qwen3.5 397B A17B",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.5,
+      "output_price_per_1m": 3.6,
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, ac…",
+      "created": 1771223018
     },
     {
       "id": "qwen/qwen3.8-max-0902:batch",
@@ -5958,6 +5958,24 @@
       "created": 1796311489
     },
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "provider_slug": "moonshotai",
+      "input_price_per_1m": 0.3,
+      "output_price_per_1m": 1.2,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensit…",
+      "created": 1798207066
+    },
+    {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "provider": "Moonshot AI",
@@ -6951,6 +6969,23 @@
       "modality": "text->text",
       "description": "Hy-MT2-7B is a 7B-parameter translation model from Tencent. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for structured, deli…",
       "created": 1787148797
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Hy4.1 flash (TEE)",
+      "provider": "Tencent",
+      "provider_slug": "tencent",
+      "input_price_per_1m": 0.15,
+      "output_price_per_1m": 0.6,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image->text",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It a…",
+      "created": 1798084902
     },
     {
       "id": "tencent/hy4",
