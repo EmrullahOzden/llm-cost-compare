@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T09:31:36.148003+00:00",
+  "updated_at": "2026-12-29T09:16:41.121304+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 458,
+  "total_models": 453,
   "providers": [
     "Aion Labs",
     "Amazon",
@@ -570,23 +570,6 @@
       "created": 1784912544
     },
     {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "name": "Claude Opus 4.1 (batch)",
-      "provider": "Anthropic",
-      "provider_slug": "anthropic",
-      "input_price_per_1m": 7.5,
-      "output_price_per_1m": 37.5,
-      "context_length": 200000,
-      "max_completion_tokens": 32000,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file->text",
-      "description": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified…",
-      "created": 1754411591
-    },
-    {
       "id": "anthropic/claude-fable-5.2",
       "name": "Claude Fable 5.2",
       "provider": "Anthropic",
@@ -710,10 +693,10 @@
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.02,
-      "output_price_per_1m": 0.1,
+      "input_price_per_1m": 0.015,
+      "output_price_per_1m": 0.06,
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "tags": [
         "Vision",
         "Reasoning",
@@ -728,7 +711,7 @@
       "name": "DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.023,
+      "input_price_per_1m": 0.038,
       "output_price_per_1m": 0.135,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
@@ -1210,24 +1193,6 @@
       "created": 1741905510
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "name": "Gemma 4 31B",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.069,
-      "output_price_per_1m": 0.116,
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinkin…",
-      "created": 1775148486
-    },
-    {
       "id": "google/gemma-3-12b-it",
       "name": "Gemma 3 12B",
       "provider": "Google",
@@ -1243,6 +1208,24 @@
       "modality": "text+image->text",
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
       "created": 1741902625
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Gemma 4 31B",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.083,
+      "output_price_per_1m": 0.139,
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinkin…",
+      "created": 1775148486
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -1416,23 +1399,6 @@
       "created": 1778168828
     },
     {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Gemini 3.1 Flash Lite Preview",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.25,
-      "output_price_per_1m": 1.5,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file+audio+video->text",
-      "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini…",
-      "created": 1772512673
-    },
-    {
       "id": "google/gemini-3.1-flash-lite-image",
       "name": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
       "provider": "Google",
@@ -1550,23 +1516,6 @@
       "modality": "text+image+file+audio+video->text",
       "description": "Gemini 3 Flash Preview is a high speed, high value thinking model designed for agentic workflows, multi turn chat, and coding assistance. It delivers near Pro level reasoning and…",
       "created": 1765987078
-    },
-    {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.5,
-      "output_price_per_1m": 3.0,
-      "context_length": 65536,
-      "max_completion_tokens": 58982,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image->text+image",
-      "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed.…",
-      "created": 1772119558
     },
     {
       "id": "google/gemini-3.1-flash-image",
@@ -1875,23 +1824,6 @@
       "created": 1793898961
     },
     {
-      "id": "google/gemini-2.5-pro-preview",
-      "name": "Gemini 2.5 Pro Preview 06-05",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 1.25,
-      "output_price_per_1m": 10.0,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file+audio->text",
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to…",
-      "created": 1749137257
-    },
-    {
       "id": "google/gemini-4-argon:batch",
       "name": "Gemini 4 Argon (batch)",
       "provider": "Google",
@@ -1958,23 +1890,6 @@
       "modality": "text+image+file+audio+video->text",
       "description": "Gemini 3.1 Pro Preview Custom Tools is a variant of Gemini 3.1 Pro that improves tool selection behavior by preventing overuse of a general bash tool when more efficient third-par…",
       "created": 1772045923
-    },
-    {
-      "id": "google/gemini-3-pro-image-preview",
-      "name": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 2.0,
-      "output_price_per_1m": 12.0,
-      "context_length": 65536,
-      "max_completion_tokens": 32768,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image->text+image",
-      "description": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal rea…",
-      "created": 1763653797
     },
     {
       "id": "google/gemini-3-pro-image",
@@ -2215,10 +2130,10 @@
       "name": "Muse Glimmer 1.5",
       "provider": "Meta",
       "provider_slug": "meta",
-      "input_price_per_1m": 0.29,
+      "input_price_per_1m": 0.3,
       "output_price_per_1m": 1.2,
       "context_length": 1048576,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning"
@@ -4389,6 +4304,22 @@
       "created": 1772053776
     },
     {
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen3 Coder 30B A3B Instruct",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.07,
+      "output_price_per_1m": 0.28,
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "tags": [
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-sc…",
+      "created": 1753972379
+    },
+    {
       "id": "qwen/qwen3-14b",
       "name": "Qwen3 14B",
       "provider": "Qwen",
@@ -4508,20 +4439,20 @@
       "created": 1789959954
     },
     {
-      "id": "qwen/qwen3-coder-30b-a3b-instruct",
-      "name": "Qwen3 Coder 30B A3B Instruct",
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen3 235B A22B Instruct 2507",
       "provider": "Qwen",
       "provider_slug": "qwen",
-      "input_price_per_1m": 0.15,
-      "output_price_per_1m": 0.6,
+      "input_price_per_1m": 0.09,
+      "output_price_per_1m": 0.55,
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 16384,
       "tags": [
         "Open-Source"
       ],
       "modality": "text->text",
-      "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-sc…",
-      "created": 1753972379
+      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward p…",
+      "created": 1753119555
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -4604,22 +4535,6 @@
       "modality": "text->text",
       "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and onl…",
       "created": 1770164101
-    },
-    {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "name": "Qwen3 235B A22B Instruct 2507",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.14,
-      "output_price_per_1m": 0.8,
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "tags": [
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward p…",
-      "created": 1753119555
     },
     {
       "id": "qwen/qwen3-vl-8b-instruct",
@@ -5628,8 +5543,8 @@
       "name": "Venice: Uncensored",
       "provider": "Cognitivecomputations",
       "provider_slug": "cognitivecomputations",
-      "input_price_per_1m": 0.2,
-      "output_price_per_1m": 0.9,
+      "input_price_per_1m": 0.1,
+      "output_price_per_1m": 0.45,
       "context_length": 128000,
       "max_completion_tokens": 8192,
       "tags": [],
@@ -6966,7 +6881,7 @@
       "input_price_per_1m": 1.0,
       "output_price_per_1m": 2.7,
       "context_length": 1048576,
-      "max_completion_tokens": 64000,
+      "max_completion_tokens": 943718,
       "tags": [
         "Vision",
         "Reasoning"
@@ -7179,23 +7094,6 @@
       "created": 1795227585
     },
     {
-      "id": "thinkingmachines/inkling-2-small",
-      "name": "Thinking Machines: Inkling 2 Small",
-      "provider": "Thinkingmachines",
-      "provider_slug": "thinkingmachines",
-      "input_price_per_1m": 0.15,
-      "output_price_per_1m": 0.5,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image->text",
-      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in…",
-      "created": 1794261847
-    },
-    {
       "id": "thinkingmachines/inkling-2-small:tee",
       "name": "Thinking Machines: Inkling 2 Small (TEE)",
       "provider": "Thinkingmachines",
@@ -7228,6 +7126,23 @@
       "modality": "text+image+audio->text",
       "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more…",
       "created": 1785443117
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "provider": "Thinkingmachines",
+      "provider_slug": "thinkingmachines",
+      "input_price_per_1m": 0.19,
+      "output_price_per_1m": 1.5,
+      "context_length": 1048576,
+      "max_completion_tokens": 40960,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image->text",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in…",
+      "created": 1794261847
     },
     {
       "id": "thinkingmachines/inkling",
