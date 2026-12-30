@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:16:41.121304+00:00",
+  "updated_at": "2026-12-30T09:07:06.353241+00:00",
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 453,
   "providers": [
@@ -689,42 +689,6 @@
       "created": 1754411591
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.015,
-      "output_price_per_1m": 0.06,
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
-      "created": 1797250980
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.038,
-      "output_price_per_1m": 0.135,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
-      "created": 1797250980
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
       "name": "DeepSeek V4.1 Flash 1017 (batch)",
       "provider": "DeepSeek",
@@ -776,6 +740,24 @@
       "modality": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters…",
       "created": 1789021285
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.05,
+      "output_price_per_1m": 0.15,
+      "context_length": 1048576,
+      "max_completion_tokens": 384000,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
+      "created": 1797250980
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731",
@@ -1002,12 +984,30 @@
       "created": 1792225624
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.3,
+      "output_price_per_1m": 1.2,
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
+      "created": 1797250980
+    },
+    {
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek V4 Pro 0423",
       "provider": "DeepSeek",
       "provider_slug": "deepseek",
-      "input_price_per_1m": 0.89,
-      "output_price_per_1m": 1.5069,
+      "input_price_per_1m": 0.9,
+      "output_price_per_1m": 1.7,
       "context_length": 1048576,
       "max_completion_tokens": 393216,
       "tags": [
@@ -1193,6 +1193,24 @@
       "created": 1741905510
     },
     {
+      "id": "google/gemma-4-31b-it",
+      "name": "Gemma 4 31B",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.064,
+      "output_price_per_1m": 0.108,
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinkin…",
+      "created": 1775148486
+    },
+    {
       "id": "google/gemma-3-12b-it",
       "name": "Gemma 3 12B",
       "provider": "Google",
@@ -1208,24 +1226,6 @@
       "modality": "text+image->text",
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
       "created": 1741902625
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "name": "Gemma 4 31B",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.083,
-      "output_price_per_1m": 0.139,
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinkin…",
-      "created": 1775148486
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -4214,24 +4214,6 @@
       "created": 1785190561
     },
     {
-      "id": "qwen/qwen4-35b-a3b",
-      "name": "Qwen4 35B A3B",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.02,
-      "output_price_per_1m": 0.15,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-runni…",
-      "created": 1796350868
-    },
-    {
       "id": "qwen/qwen4-35b-a3b:tee",
       "name": "Qwen4 35B A3B (TEE)",
       "provider": "Qwen",
@@ -4368,6 +4350,24 @@
       "modality": "text->text",
       "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is de…",
       "created": 1753806965
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.06,
+      "output_price_per_1m": 0.36,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-runni…",
+      "created": 1796350868
     },
     {
       "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
@@ -5363,8 +5363,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.5,
-      "output_price_per_1m": 1.337,
+      "input_price_per_1m": 0.496,
+      "output_price_per_1m": 1.451,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
@@ -6908,23 +6908,6 @@
       "created": 1797869677
     },
     {
-      "id": "tencent/hy4-flash",
-      "name": "Hy4 flash",
-      "provider": "Tencent",
-      "provider_slug": "tencent",
-      "input_price_per_1m": 0.035,
-      "output_price_per_1m": 0.1405,
-      "context_length": 1048576,
-      "max_completion_tokens": 471859,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image->text",
-      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency a…",
-      "created": 1794838706
-    },
-    {
       "id": "tencent/hy4.1-flash",
       "name": "Hy4.1 flash",
       "provider": "Tencent",
@@ -6954,6 +6937,23 @@
       "modality": "text->text",
       "description": "Hy-MT2-1.8B is a compact 1.8B-parameter translation model from Tencent. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for stru…",
       "created": 1787231581
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "Hy4 flash",
+      "provider": "Tencent",
+      "provider_slug": "tencent",
+      "input_price_per_1m": 0.05,
+      "output_price_per_1m": 0.2,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image->text",
+      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency a…",
+      "created": 1794838706
     },
     {
       "id": "tencent/hy-mt2-30b-a3b",
@@ -7486,6 +7486,23 @@
       "created": 1793626154
     },
     {
+      "id": "z-ai/glm-5.3",
+      "name": "GLM 5.3",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 0.0774,
+      "output_price_per_1m": 1.554,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context…",
+      "created": 1787086655
+    },
+    {
       "id": "z-ai/glm-4.7",
       "name": "GLM 4.7",
       "provider": "Z.ai",
@@ -7501,23 +7518,6 @@
       "modality": "text->text",
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates sig…",
       "created": 1766378014
-    },
-    {
-      "id": "z-ai/glm-5.3",
-      "name": "GLM 5.3",
-      "provider": "Z.ai",
-      "provider_slug": "z-ai",
-      "input_price_per_1m": 0.45,
-      "output_price_per_1m": 2.0,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context…",
-      "created": 1787086655
     },
     {
       "id": "z-ai/glm-4.6",
@@ -7554,23 +7554,6 @@
       "created": 1770829182
     },
     {
-      "id": "z-ai/glm-5.2",
-      "name": "GLM 5.2",
-      "provider": "Z.ai",
-      "provider_slug": "z-ai",
-      "input_price_per_1m": 0.62,
-      "output_price_per_1m": 2.42,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level…",
-      "created": 1781631930
-    },
-    {
       "id": "z-ai/glm-5v-turbo",
       "name": "GLM 5V Turbo",
       "provider": "Z.ai",
@@ -7587,6 +7570,23 @@
       "modality": "text+image+video->text",
       "description": "GLM-5V-Turbo is Z.ai’s first native multimodal agent foundation model, built for vision-based coding and agent-driven tasks. It natively handles image, video, and text inputs, exc…",
       "created": 1775061458
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "name": "GLM 5.2",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 0.065,
+      "output_price_per_1m": 5.2,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level…",
+      "created": 1781631930
     },
     {
       "id": "z-ai/glm-5.4",
