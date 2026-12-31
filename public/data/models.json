@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:07:06.353241+00:00",
+  "updated_at": "2026-12-31T09:05:28.895670+00:00",
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 453,
   "providers": [
@@ -1002,23 +1002,6 @@
       "created": 1797250980
     },
     {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek V4 Pro 0423",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.9,
-      "output_price_per_1m": 1.7,
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is design…",
-      "created": 1777000679
-    },
-    {
       "id": "deepseek/deepseek-r1-0528",
       "name": "R1 0528",
       "provider": "DeepSeek",
@@ -1034,6 +1017,23 @@
       "modality": "text->text",
       "description": "May 28th update to the [original DeepSeek R1](/deepseek/deepseek-r1) Performance on par with [OpenAI o1](/openai/o1), but open-sourced and with fully open reasoning tokens. It's 6…",
       "created": 1748455170
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro 0423",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 1.3,
+      "output_price_per_1m": 2.6,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is design…",
+      "created": 1777000679
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -1158,6 +1158,23 @@
       "created": 1797376078
     },
     {
+      "id": "google/gemma-3-4b-it",
+      "name": "Gemma 3 4B",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.04,
+      "output_price_per_1m": 0.05,
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "tags": [
+        "Vision",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
+      "created": 1741905510
+    },
+    {
       "id": "google/gemma-4-26b-a4b-it:tee",
       "name": "Gemma 4 26B A4B  (TEE)",
       "provider": "Google",
@@ -1176,29 +1193,12 @@
       "created": 1775227989
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "name": "Gemma 3 4B",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.05,
-      "output_price_per_1m": 0.1,
-      "context_length": 131072,
-      "max_completion_tokens": 16384,
-      "tags": [
-        "Vision",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers impro…",
-      "created": 1741905510
-    },
-    {
       "id": "google/gemma-4-31b-it",
       "name": "Gemma 4 31B",
       "provider": "Google",
       "provider_slug": "google",
-      "input_price_per_1m": 0.064,
-      "output_price_per_1m": 0.108,
+      "input_price_per_1m": 0.059,
+      "output_price_per_1m": 0.098,
       "context_length": 262144,
       "max_completion_tokens": 16384,
       "tags": [
@@ -1232,8 +1232,8 @@
       "name": "Gemma 4 26B A4B",
       "provider": "Google",
       "provider_slug": "google",
-      "input_price_per_1m": 0.075,
-      "output_price_per_1m": 0.225,
+      "input_price_per_1m": 0.0455,
+      "output_price_per_1m": 0.221,
       "context_length": 262144,
       "max_completion_tokens": 235929,
       "tags": [
@@ -4214,6 +4214,24 @@
       "created": 1785190561
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.02,
+      "output_price_per_1m": 0.15,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-runni…",
+      "created": 1796350868
+    },
+    {
       "id": "qwen/qwen4-35b-a3b:tee",
       "name": "Qwen4 35B A3B (TEE)",
       "provider": "Qwen",
@@ -4340,34 +4358,16 @@
       "name": "Qwen3 30B A3B Instruct 2507",
       "provider": "Qwen",
       "provider_slug": "qwen",
-      "input_price_per_1m": 0.09,
-      "output_price_per_1m": 0.3,
+      "input_price_per_1m": 0.1,
+      "output_price_per_1m": 0.32,
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 65536,
       "tags": [
         "Open-Source"
       ],
       "modality": "text->text",
       "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is de…",
       "created": 1753806965
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b",
-      "name": "Qwen4 35B A3B",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.06,
-      "output_price_per_1m": 0.36,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-runni…",
-      "created": 1796350868
     },
     {
       "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
@@ -4726,6 +4726,24 @@
       "created": 1780491783
     },
     {
+      "id": "qwen/qwen3.8-27b:batch",
+      "name": "Qwen3.8 27B (batch)",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.12,
+      "output_price_per_1m": 1.5,
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent task…",
+      "created": 1786722910
+    },
+    {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
       "name": "Qwen2.5 Coder 32B Instruct",
       "provider": "Qwen",
@@ -4846,24 +4864,6 @@
       "modality": "text+image->text",
       "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets ge…",
       "created": 1758668687
-    },
-    {
-      "id": "qwen/qwen3.8-27b:batch",
-      "name": "Qwen3.8 27B (batch)",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.16,
-      "output_price_per_1m": 2.0,
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent task…",
-      "created": 1786722910
     },
     {
       "id": "qwen/qwen3.6-plus",
@@ -5363,8 +5363,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.496,
-      "output_price_per_1m": 1.451,
+      "input_price_per_1m": 0.5,
+      "output_price_per_1m": 1.498,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
