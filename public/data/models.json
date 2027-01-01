@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T09:05:28.895670+00:00",
+  "updated_at": "2027-01-01T09:29:43.120476+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 453,
+  "total_models": 451,
   "providers": [
     "Aion Labs",
     "Amazon",
@@ -22,7 +22,6 @@
     "KT",
     "Liquid",
     "Meta",
-    "Microsoft",
     "MiniMax",
     "Mistral",
     "Moonshot AI",
@@ -794,24 +793,6 @@
       "created": 1777000666
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek V4.1 Flash",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.05,
-      "output_price_per_1m": 0.24,
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters…",
-      "created": 1789021285
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
@@ -862,6 +843,42 @@
       "modality": "text->text",
       "description": "DeepSeek-V3.2-Exp is an experimental large language model released by DeepSeek as an intermediate step between V3.1 and future architectures. It introduces DeepSeek Sparse Attenti…",
       "created": 1759150481
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.13,
+      "output_price_per_1m": 0.59,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters…",
+      "created": 1789021285
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "provider_slug": "deepseek",
+      "input_price_per_1m": 0.15,
+      "output_price_per_1m": 0.6,
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image->text",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
+      "created": 1797250980
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -982,24 +999,6 @@
       "modality": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-e…",
       "created": 1792225624
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "provider": "DeepSeek",
-      "provider_slug": "deepseek",
-      "input_price_per_1m": 0.3,
-      "output_price_per_1m": 1.2,
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image->text",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.…",
-      "created": 1797250980
     },
     {
       "id": "deepseek/deepseek-r1-0528",
@@ -1416,57 +1415,6 @@
       "created": 1782837225
     },
     {
-      "id": "google/gemini-3.6-flash:batch",
-      "name": "Gemini 3.6 Flash (batch)",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.375,
-      "output_price_per_1m": 1.875,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file+audio+video->text",
-      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessa…",
-      "created": 1784646733
-    },
-    {
-      "id": "google/gemini-3.7-flash:batch",
-      "name": "Gemini 3.7 Flash (batch)",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.375,
-      "output_price_per_1m": 1.875,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file+audio+video->text",
-      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performan…",
-      "created": 1786640581
-    },
-    {
-      "id": "google/gemini-3.8-flash:batch",
-      "name": "Gemini 3.8 Flash (batch)",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.375,
-      "output_price_per_1m": 1.875,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file+audio+video->text",
-      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "created": 1788362056
-    },
-    {
       "id": "google/gemini-3.5-flash-lite",
       "name": "Gemini 3.5 Flash Lite",
       "provider": "Google",
@@ -1535,8 +1483,8 @@
       "created": 1781754065
     },
     {
-      "id": "google/gemini-3.6-flash",
-      "name": "Gemini 3.6 Flash",
+      "id": "google/gemini-3.6-flash:batch",
+      "name": "Gemini 3.6 Flash (batch)",
       "provider": "Google",
       "provider_slug": "google",
       "input_price_per_1m": 0.75,
@@ -1552,8 +1500,8 @@
       "created": 1784646733
     },
     {
-      "id": "google/gemini-3.7-flash",
-      "name": "Gemini 3.7 Flash",
+      "id": "google/gemini-3.7-flash:batch",
+      "name": "Gemini 3.7 Flash (batch)",
       "provider": "Google",
       "provider_slug": "google",
       "input_price_per_1m": 0.75,
@@ -1567,6 +1515,23 @@
       "modality": "text+image+file+audio+video->text",
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performan…",
       "created": 1786640581
+    },
+    {
+      "id": "google/gemini-3.8-flash:batch",
+      "name": "Gemini 3.8 Flash (batch)",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 0.75,
+      "output_price_per_1m": 3.75,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file+audio+video->text",
+      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
+      "created": 1788362056
     },
     {
       "id": "google/gemini-4-hydrogen:batch",
@@ -1637,23 +1602,6 @@
       "created": 1796749366
     },
     {
-      "id": "google/gemini-3.8-flash",
-      "name": "Gemini 3.8 Flash",
-      "provider": "Google",
-      "provider_slug": "google",
-      "input_price_per_1m": 0.825,
-      "output_price_per_1m": 4.125,
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Vision",
-        "Reasoning"
-      ],
-      "modality": "text+image+file+audio+video->text",
-      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "created": 1788362056
-    },
-    {
       "id": "google/gemini-3.5-flash:batch",
       "name": "Gemini 3.5 Flash (batch)",
       "provider": "Google",
@@ -1686,6 +1634,40 @@
       "modality": "text+image+file+audio+video->text",
       "description": "Gemini 3.1 Pro Preview is Google’s frontier reasoning model, delivering enhanced software engineering performance, improved agentic reliability, and more efficient token usage acr…",
       "created": 1771509627
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "name": "Gemini 3.6 Flash",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 1.5,
+      "output_price_per_1m": 7.5,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file+audio+video->text",
+      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessa…",
+      "created": 1784646733
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 1.5,
+      "output_price_per_1m": 7.5,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file+audio+video->text",
+      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performan…",
+      "created": 1786640581
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -1771,6 +1753,23 @@
       "modality": "text+image->text+image",
       "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional…",
       "created": 1796749366
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "provider_slug": "google",
+      "input_price_per_1m": 1.65,
+      "output_price_per_1m": 8.25,
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning"
+      ],
+      "modality": "text+image+file+audio+video->text",
+      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
+      "created": 1788362056
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -2457,20 +2456,6 @@
       "created": 1761835144
     },
     {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Codestral 2508 (batch)",
-      "provider": "Mistral",
-      "provider_slug": "mistralai",
-      "input_price_per_1m": 0.15,
-      "output_price_per_1m": 0.45,
-      "context_length": 256000,
-      "max_completion_tokens": 204800,
-      "tags": [],
-      "modality": "text+file->text",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code corre…",
-      "created": 1754079630
-    },
-    {
       "id": "mistralai/mistral-small-2603",
       "name": "Mistral Small 4",
       "provider": "Mistral",
@@ -2520,20 +2505,6 @@
       "modality": "text+image+file->text",
       "description": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Ap…",
       "created": 1764624472
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "name": "Codestral 2508",
-      "provider": "Mistral",
-      "provider_slug": "mistralai",
-      "input_price_per_1m": 0.3,
-      "output_price_per_1m": 0.9,
-      "context_length": 256000,
-      "max_completion_tokens": 204800,
-      "tags": [],
-      "modality": "text+file->text",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code corre…",
-      "created": 1754079630
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -2670,6 +2641,23 @@
       "created": 1754414231
     },
     {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "name": "gpt-oss-safeguard-20b",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "input_price_per_1m": 0.07,
+      "output_price_per_1m": 0.2,
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "tags": [
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text->text",
+      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safet…",
+      "created": 1761752836
+    },
+    {
       "id": "openai/gpt-6-luna:batch",
       "name": "GPT-6 Luna (batch)",
       "provider": "OpenAI",
@@ -2768,23 +2756,6 @@
       "modality": "text+image+file->text",
       "description": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million...",
       "created": 1744651369
-    },
-    {
-      "id": "openai/gpt-oss-safeguard-20b",
-      "name": "gpt-oss-safeguard-20b",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "input_price_per_1m": 0.17,
-      "output_price_per_1m": 0.36,
-      "context_length": 131072,
-      "max_completion_tokens": 65536,
-      "tags": [
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safet…",
-      "created": 1761752836
     },
     {
       "id": "openai/gpt-6-luna",
@@ -4760,6 +4731,24 @@
       "created": 1731368400
     },
     {
+      "id": "qwen/qwen3.5-27b",
+      "name": "Qwen3.5-27B",
+      "provider": "Qwen",
+      "provider_slug": "qwen",
+      "input_price_per_1m": 0.195,
+      "output_price_per_1m": 1.56,
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its o…",
+      "created": 1772053810
+    },
+    {
       "id": "qwen/qwen2.5-vl-72b-instruct",
       "name": "Qwen2.5 VL 72B Instruct",
       "provider": "Qwen",
@@ -4902,24 +4891,6 @@
       "created": 1772053789
     },
     {
-      "id": "qwen/qwen3.5-27b",
-      "name": "Qwen3.5-27B",
-      "provider": "Qwen",
-      "provider_slug": "qwen",
-      "input_price_per_1m": 0.26,
-      "output_price_per_1m": 2.6,
-      "context_length": 262144,
-      "max_completion_tokens": 81920,
-      "tags": [
-        "Vision",
-        "Reasoning",
-        "Open-Source"
-      ],
-      "modality": "text+image+video->text",
-      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its o…",
-      "created": 1772053810
-    },
-    {
       "id": "qwen/qwen3.6-27b:tee",
       "name": "Qwen3.6 27B (TEE)",
       "provider": "Qwen",
@@ -4942,10 +4913,10 @@
       "name": "Qwen3.6 27B",
       "provider": "Qwen",
       "provider_slug": "qwen",
-      "input_price_per_1m": 0.45,
+      "input_price_per_1m": 0.32,
       "output_price_per_1m": 3.2,
       "context_length": 262144,
-      "max_completion_tokens": 32768,
+      "max_completion_tokens": 81920,
       "tags": [
         "Vision",
         "Reasoning",
@@ -5363,8 +5334,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
       "provider_slug": "amazon",
-      "input_price_per_1m": 0.5,
-      "output_price_per_1m": 1.498,
+      "input_price_per_1m": 0.409,
+      "output_price_per_1m": 1.226,
       "context_length": 1048576,
       "max_completion_tokens": 131072,
       "tags": [
@@ -5871,22 +5842,6 @@
       "modality": "text->text",
       "description": "LFM2.5-24B-A2B is a mixture-of-experts reasoning model from Liquid AI with 24B total and 2.45B active parameters. It always reasons before answering and is built for agents that c…",
       "created": 1791912025
-    },
-    {
-      "id": "microsoft/phi-4",
-      "name": "Phi 4",
-      "provider": "Microsoft",
-      "provider_slug": "microsoft",
-      "input_price_per_1m": 0.07,
-      "output_price_per_1m": 0.14,
-      "context_length": 16384,
-      "max_completion_tokens": 14745,
-      "tags": [
-        "Open-Source"
-      ],
-      "modality": "text->text",
-      "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick response…",
-      "created": 1736489872
     },
     {
       "id": "minimax/minimax-m3.1-flash",
@@ -6625,10 +6580,10 @@
       "name": "Beam 1.0 501B A23B",
       "provider": "Reflection",
       "provider_slug": "reflection",
-      "input_price_per_1m": 0.125,
-      "output_price_per_1m": 0.4,
+      "input_price_per_1m": 0.26,
+      "output_price_per_1m": 1.0,
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "tags": [
         "Reasoning"
       ],
@@ -7597,6 +7552,24 @@
       "output_price_per_1m": 4.4,
       "context_length": 1048576,
       "max_completion_tokens": 943718,
+      "tags": [
+        "Vision",
+        "Reasoning",
+        "Open-Source"
+      ],
+      "modality": "text+image+video->text",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabil…",
+      "created": 1796186836
+    },
+    {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "GLM 5.4 (TEE)",
+      "provider": "Z.ai",
+      "provider_slug": "z-ai",
+      "input_price_per_1m": 1.4,
+      "output_price_per_1m": 4.4,
+      "context_length": 262144,
+      "max_completion_tokens": 131072,
       "tags": [
         "Vision",
         "Reasoning",
